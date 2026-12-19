@@ -12,7 +12,7 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="stylesheet" href="assets/css/hub.css">
+    <link rel="stylesheet" href="assets/css/hub-v2.css">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -107,12 +107,12 @@
                 <div class="hub-intro">
                     <div>
                         <h2 id="hub-title">Basira Project Hub</h2>
-                        <p>Explore real projects in data, AI and software. Try published demos, review the approach and explore the source code.</p>
+                        <p>Explore real projects in data, AI and software. Open any project to explore its details, source code and guided interactive demos where available.</p>
                     </div>
                     <div class="hub-counts" aria-label="Project counts">
                         <div><strong id="hub-total">—</strong><span>Projects</span></div>
-                        <div><strong id="hub-demos">—</strong><span>Published links</span></div>
-                        <div><strong id="hub-streamlit">—</strong><span>Streamlit apps</span></div>
+                        <div><strong id="hub-demos">—</strong><span>Guided demos</span></div>
+                        <div><strong id="hub-streamlit">—</strong><span>Categories</span></div>
                     </div>
                 </div>
                 <div class="hub-warm" id="hub-warm" hidden>
@@ -122,14 +122,14 @@
                 <div class="hub-controls">
                     <div class="hub-control-row">
                         <label class="hub-search"><span>Search projects</span><input type="search" id="project-search" placeholder="Name, skill, tool or topic…" autocomplete="off"></label>
-                        <label class="hub-select"><span>Availability</span><select id="hub-availability"><option value="all">All projects</option><option value="demo">Published demo / page</option><option value="source">Source only</option><option value="development">In development</option></select></label>
+                        <label class="hub-select"><span>Availability</span><select id="hub-availability"><option value="all">All projects</option><option value="demo">Guided interactive demo</option><option value="source">Project details / source</option><option value="development">In development</option></select></label>
                         <label class="hub-select"><span>Sort by</span><select id="hub-sort"><option value="featured">Featured first</option><option value="title">Name A–Z</option><option value="category">Category</option></select></label>
                     </div>
                     <div id="project-filters" class="hub-categories" aria-label="Filter by project category"></div>
                     <div class="hub-results"><p id="hub-result-count" role="status"></p><button class="hub-clear" id="hub-reset" type="button">Clear filters</button></div>
                     <div class="filter-message" id="filter-message"></div>
                 </div>
-                <div class="projects-list hub-grid" id="projects-grid"><p>Loading projects…</p></div>
+                <div class="basira-grid" id="basira-project-grid"><p>Loading projects…</p></div>
                 <noscript>Enable JavaScript to explore projects and open demos.</noscript>
             </div>
         </section>
@@ -178,7 +178,7 @@
             <div class="footer-socials" id="footer-socials">
                 <!-- Icons injected -->
             </div>
-            <p>&copy; 2024. Built with Vanilla JS.</p>
+            <p>&copy; 2024. Built with Vanilla JS. · <a href="manage-projects.html">Manage projects</a></p>
         </div>
     </footer>
 
@@ -201,8 +201,9 @@
         <div id="hub-dialog-content" class="hub-dialog-content"></div>
         <div id="hub-demo-stage" class="hub-demo-stage" hidden></div>
     </dialog>
-    <script src="assets/js/hub.js"></script>
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/demo-v2.js"></script>
+    <script src="assets/js/hub-v2.js"></script>
+    <script src="assets/js/main-v2.js"></script>
 </body>
 
 </html>

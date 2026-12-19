@@ -34,8 +34,8 @@
   },
   {
     "id": "sales_analysis_python_project2",
-    "title": "Sales Analysis Dashboard",
-    "description": "Comprehensive sales analysis by year, sector, and other parameters. Interactive dashboard built with Python.",
+    "title": "CRM Sales Opportunities Dashboard",
+    "description": "Explore sales pipeline performance by quarter, manager, sector, product and deal stage using the original 8,800 opportunities.",
     "approach": "Python -> Streamlit",
     "result": "Dashboard created successfully.",
     "tags": [
@@ -62,15 +62,17 @@
     },
     "featured": true,
     "hubCategory": "Data Analytics",
-    "demoPlatform": "Streamlit",
-    "demoNote": "Duplicate of CRM Sales Opportunities.",
+    "demoPlatform": "In-browser guided demo",
+    "demoNote": "Uses the original project assets, with fixed, supported inputs. No upload or Streamlit wake-up is required.",
     "hubStatus": "Completed",
-    "hubHidden": true
+    "hubHidden": true,
+    "nativeDemo": "crm",
+    "tryIt": "Open the guided interactive test to explore the original project data or model using supported inputs."
   },
   {
     "id": "UK_Railway_streamlit_project3",
     "title": "UK National Rail Performance",
-    "description": "An interactive dashboard for railway sales, popular routes, revenue, delays and refunds.",
+    "description": "Explore 31,653 UK railway journeys with the original January–April 2024 dataset.",
     "approach": "Object-oriented Python data preparation and interactive Streamlit visualizations.",
     "result": "Explore route and ticket revenue, peak travel times and on-time performance.",
     "tags": [
@@ -96,16 +98,17 @@
     },
     "featured": true,
     "hubCategory": "Data Analytics",
-    "demoPlatform": "Streamlit",
-    "demoNote": "App URL documented in the project repository. Hosting availability may vary.",
+    "demoPlatform": "In-browser guided demo",
+    "demoNote": "Uses the original project assets, with fixed, supported inputs. No upload or Streamlit wake-up is required.",
     "hubStatus": "Completed",
-    "tryIt": "Use the sample data or upload a CSV, then explore route revenue, peak travel times and delay groups."
+    "tryIt": "Open the guided interactive test to explore the original project data or model using supported inputs.",
+    "nativeDemo": "rail"
   },
   {
     "id": "tips_prediction_project4",
     "title": "Tips Prediction ML",
-    "description": "Estimates recommended tips based on bill details. Includes feature impact analysis.",
-    "approach": "Machine Learning -> Streamlit App",
+    "description": "Estimate tips from actual dining examples using the original random forest model.",
+    "approach": "Random forest regression with the original categorical encodings and standardized bill and tip values.",
     "result": "Model deployed with user interface.",
     "tags": [
       "Machine Learning",
@@ -129,16 +132,17 @@
     },
     "featured": true,
     "hubCategory": "Machine Learning",
-    "demoPlatform": "Streamlit",
-    "demoNote": "App URL documented in the project repository. Hosting availability may vary.",
+    "demoPlatform": "In-browser guided demo",
+    "demoNote": "Uses the original project assets, with fixed, supported inputs. No upload or Streamlit wake-up is required.",
     "hubStatus": "Completed",
-    "tryIt": "Enter guest and visit details to estimate a tip and inspect feature impact. The demo can save and export previous predictions."
+    "tryIt": "Open the guided interactive test to explore the original project data or model using supported inputs.",
+    "nativeDemo": "tips"
   },
   {
     "id": "car_price_ml",
     "title": "Car Price Prediction",
-    "description": "Predicts used car selling prices using an Extra Trees Regressor model. Features robust preprocessing and an interactive Streamlit UI.",
-    "approach": "Extra Trees Regressor -> Streamlit",
+    "description": "Predict used-car prices from documented vehicle examples using the original trained decision tree.",
+    "approach": "Decision tree regression with the original categorical encodings, numeric scaler and log-price target.",
     "result": "A trained Extra Trees regression model with a Streamlit inference interface.",
     "tags": [
       "Machine Learning",
@@ -151,7 +155,7 @@
       "Scikit-learn",
       "Pandas",
       "Streamlit",
-      "ExtraTreesRegressor"
+      "Decision Tree Regressor"
     ],
     "date": "2025-01",
     "status": "Completed",
@@ -162,10 +166,11 @@
     },
     "featured": true,
     "hubCategory": "Machine Learning",
-    "demoPlatform": "Streamlit",
-    "demoNote": "App URL documented in the project repository. Hosting availability may vary.",
+    "demoPlatform": "In-browser guided demo",
+    "demoNote": "Uses the original project assets, with fixed, supported inputs. No upload or Streamlit wake-up is required.",
     "hubStatus": "Completed",
-    "tryIt": "Enter a car’s characteristics and submit the form to get a model-estimated selling price."
+    "tryIt": "Open the guided interactive test to explore the original project data or model using supported inputs.",
+    "nativeDemo": "car"
   },
   {
     "id": "pizza_price_ml",
@@ -194,41 +199,11 @@
     },
     "featured": false,
     "hubCategory": "Machine Learning",
-    "demoPlatform": "Streamlit",
-    "demoNote": "App URL documented in the project repository. Hosting availability may vary.",
+    "demoPlatform": "In-browser guided demo",
+    "demoNote": "Uses the original project assets, with fixed, supported inputs. No upload or Streamlit wake-up is required.",
     "hubStatus": "Completed",
-    "tryIt": "Enter pizza-related features and run the model to estimate a price."
-  },
-  {
-    "id": "crm_sales_opp",
-    "title": "CRM Sales Opportunities Dashboard",
-    "description": "Explore sales opportunities and pipeline performance across years and sectors.",
-    "approach": "Python data analysis with an interactive Streamlit interface.",
-    "result": "A dashboard for exploring sales and opportunity patterns.",
-    "tags": [
-      "Data Analysis",
-      "Dashboard",
-      "CRM"
-    ],
-    "category": "DS&DA",
-    "tech": [
-      "Python",
-      "Streamlit",
-      "Pandas"
-    ],
-    "date": "2025-01",
-    "status": "Completed",
-    "image": "assets/images/CRM Sales Opportunities.png",
-    "links": {
-      "github": "https://github.com/amr552/CRM-Sales-Opportunities",
-      "demo": "https://exdkc9bhlltxnwp2nqengp.streamlit.app/"
-    },
-    "featured": true,
-    "hubCategory": "Data Analytics",
-    "demoPlatform": "Streamlit",
-    "demoNote": "App URL documented in the project README.",
-    "hubStatus": "Completed",
-    "tryIt": "Choose a year, sector or other available filters to explore opportunities and sales patterns."
+    "tryIt": "Open the guided interactive test to explore the original project data or model using supported inputs.",
+    "nativeDemo": "pizza"
   },
   {
     "id": "excel_market_analysis",
@@ -416,8 +391,8 @@
     },
     "featured": true,
     "demoPlatform": "Hugging Face",
-    "demoNote": "App URL documented in the repository. The Space may need to wake up or may be unavailable.",
-    "tryIt": "Upload a plant leaf photograph to classify the visible symptoms. Use the result as a demonstration, not an agricultural diagnosis."
+    "demoNote": "Potato-only guided testing is pending. The published classifier has Healthy, Powdery and Rust classes; potato-specific training and test samples have not been verified. Uploads are disabled here to avoid misleading predictions.",
+    "tryIt": "Review the approach and source. A verified potato-compatible model and labeled potato leaf examples are required before enabling predictions."
   },
   {
     "id": "stack_overflow_salary",

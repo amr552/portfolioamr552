@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /portfolioamr552/admin.html
+Disallow: /portfolioamr552/review.html
+Sitemap: https://amr552.github.io/portfolioamr552/sitemap.xml

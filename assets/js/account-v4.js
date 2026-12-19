@@ -1,0 +1,12 @@
+(function(){
+const U=BasiraUI,{t,el}=U,D=BasiraData;
+function field(label,name,value='',type='text',opts={}){const l=el('label',label,'field'+(opts.full?' full':'')),i=el(type==='textarea'?'textarea':type==='select'?'select':'input');i.name=name;if(type==='select'){for(const [v,txt] of opts.options||[]){const o=el('option',txt);o.value=v;i.append(o)}}else if(type!=='textarea'){i.type=type;if(type==='checkbox')i.checked=!!value;else if(type==='password')i.autocomplete='current-password'}if(type!=='checkbox')i.value=value??'';if(opts.required)i.required=true;if(opts.max)i.maxLength=opts.max;if(opts.placeholder)i.placeholder=opts.placeholder;l.append(i);return l}
+function button(txt,cls='button',type='button'){const b=el('button',txt,cls);b.type=type;return b}
+function status(host,txt,err=false){host.textContent=txt;host.className='status notice '+(err?'error':'success')}
+function login(host,onAuth,{admin=false}={}){host.replaceChildren();const box=el('section',null,'case-panel auth-panel'),f=el('form'),msg=el('p','');box.append(el('h1',admin?t('Administrator sign-in','Beheerder inloggen'):t('Customer sign-in','Klant inloggen')),el('p',t('Use the email address authorized for this account. First-time users must confirm their email.','Gebruik het e-mailadres dat voor dit account is gemachtigd. Nieuwe gebruikers moeten hun e-mail bevestigen.')));
+ const em=field(t('Email','E-mail'),'email','','email',{required:true}),pw=field(t('Password (minimum 8 characters)','Wachtwoord (minimaal 8 tekens)'),'password','','password',{required:true});pw.lastChild.minLength=8;const actions=el('div',null,'form-actions'),sign=button(t('Sign in','Inloggen'),'button','submit'),create=button(t('Create account','Account maken'),'button secondary');actions.append(sign,create);f.append(em,pw,actions,msg);box.append(f);host.append(box);
+ async function doAuth(signup){if(!f.reportValidity())return;sign.disabled=create.disabled=true;const values=new FormData(f);try{const e=String(values.get('email')).trim(),p=values.get('password');if(signup){await D.auth.signup(e,p);if(D.auth.session())await onAuth();else status(msg,t('Check your email to confirm the account, then return here and sign in.','Bevestig uw account via e-mail, kom terug en log in.'))}else{await D.auth.signin(e,p);await onAuth()}}catch(e){status(msg,e.message,true)}finally{sign.disabled=create.disabled=false}}
+ f.onsubmit=e=>{e.preventDefault();doAuth(false)};create.onclick=()=>doAuth(true);
+}
+window.BasiraAccount={field,button,status,login};
+})();

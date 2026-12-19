@@ -35,7 +35,14 @@
     "coverAlt": "Illustrative cover for Car Crash Analysis Dashboard",
     "projectPath": "projects/car-crash-analysis/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available.",
+    "nl": {
+      "title": "Dashboard verkeersongevallen",
+      "description": "Onderzoek patronen in verkeersongevallen in New York, zoals oorzaken, locaties, seizoenen en spitsuren.",
+      "approach": "Opschoning met Python, gegevensvoorbereiding in Excel, Power Query en Power BI.",
+      "result": "Afleiding bleek een belangrijke gerapporteerde oorzaak; geografische en seizoenspatronen zijn onderzocht.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "sales_analysis_python_project2",
@@ -81,7 +88,14 @@
     "websiteStatus": "Hosted address · loading",
     "websiteNote": "This URL is documented by the project repository. The website reached its loading screen during the check; the original server may take time to start.",
     "websiteSource": "https://github.com/amr552/CRM-Sales-Opportunities/blob/main/README.md",
-    "websiteChecked": "2026-12-19"
+    "websiteChecked": "2026-12-19",
+    "nl": {
+      "title": "CRM-verkoopkansen",
+      "description": "Verken de verkooppijplijn per kwartaal, manager, sector, product en fase met de oorspronkelijke 8.800 kansen.",
+      "approach": "Python en Streamlit.",
+      "result": "Interactief dashboard voor de verkooppijplijn.",
+      "demoNote": "Gebruikt de oorspronkelijke projectgegevens en vaste, ondersteunde voorbeelden. Geen uploads of Streamlit-opstart nodig."
+    }
   },
   {
     "id": "UK_Railway_streamlit_project3",
@@ -125,7 +139,14 @@
     "websiteStatus": "Hosted address · loading",
     "websiteNote": "This URL is documented by the project repository. The website reached its loading screen during the check; the original server may take time to start.",
     "websiteSource": "https://github.com/amr552/UK-Rail-/blob/main/README.md",
-    "websiteChecked": "2026-12-19"
+    "websiteChecked": "2026-12-19",
+    "nl": {
+      "title": "Britse spoorwegprestaties",
+      "description": "Verken 31.653 Britse treinreizen met de originele gegevens van januari–april 2024.",
+      "approach": "Objectgeoriënteerde datavoorbereiding in Python en interactieve Streamlit-visualisaties.",
+      "result": "Ontdek omzet per route en ticket, spitsuren en punctualiteit.",
+      "demoNote": "Gebruikt de oorspronkelijke projectgegevens en vaste, ondersteunde voorbeelden. Geen uploads of Streamlit-opstart nodig."
+    }
   },
   {
     "id": "tips_prediction_project4",
@@ -168,7 +189,14 @@
     "websiteStatus": "Hosted address · loading",
     "websiteNote": "This URL is documented by the project repository. The website reached its loading screen during the check; the original server may take time to start.",
     "websiteSource": "https://github.com/amr552/tips-prediction-Machine-learning-/blob/main/README.md",
-    "websiteChecked": "2026-12-19"
+    "websiteChecked": "2026-12-19",
+    "nl": {
+      "title": "Fooien voorspellen",
+      "description": "Schat fooien met echte voorbeelden uit de horeca en het oorspronkelijke random forest-model.",
+      "approach": "Random forest-regressie met oorspronkelijke categoriecodering en gestandaardiseerde waarden.",
+      "result": "Model met gebruikersinterface.",
+      "demoNote": "Gebruikt de oorspronkelijke projectgegevens en vaste, ondersteunde voorbeelden. Geen uploads of Streamlit-opstart nodig."
+    }
   },
   {
     "id": "car_price_ml",
@@ -211,7 +239,14 @@
     "websiteStatus": "Hosted address · loading",
     "websiteNote": "This URL is documented by the project repository. The website reached its loading screen during the check; the original server may take time to start.",
     "websiteSource": "https://github.com/amr552/car_price_prediction_ML_model/blob/main/README.md",
-    "websiteChecked": "2026-12-19"
+    "websiteChecked": "2026-12-19",
+    "nl": {
+      "title": "Autoprijzen voorspellen",
+      "description": "Voorspel tweedehandsautoprijzen met gedocumenteerde voorbeelden en het oorspronkelijk getrainde beslisboommodel.",
+      "approach": "Beslisboomregressie met oorspronkelijke codering, schaling en log-prijsdoel.",
+      "result": "Getraind Extra Trees-regressiemodel met Streamlit-interface.",
+      "demoNote": "Gebruikt de oorspronkelijke projectgegevens en vaste, ondersteunde voorbeelden. Geen uploads of Streamlit-opstart nodig."
+    }
   },
   {
     "id": "pizza_price_ml",
@@ -252,7 +287,14 @@
     "websiteStatus": "Original app · model issue",
     "websiteNote": "This URL is documented by the project repository. The website reached its loading screen during the check; the original server may take time to start. The original price model returned invalid negative estimates in earlier tests; guided predictions remain disabled.",
     "websiteSource": "https://github.com/amr552/pizzapricepredictionregapp/blob/main/README.md",
-    "websiteChecked": "2026-12-19"
+    "websiteChecked": "2026-12-19",
+    "nl": {
+      "title": "Pizzaprijzen voorspellen",
+      "description": "ML-app voor het voorspellen van pizzaprijzen op basis van receptkenmerken.",
+      "approach": "Random Forest en Streamlit.",
+      "result": "Regressiemodel met Streamlit-interface.",
+      "demoNote": "Voorspelling uitgeschakeld: het oorspronkelijke model gaf negatieve uitkomsten; de doelschaling en valuta moeten worden geverifieerd."
+    }
   },
   {
     "id": "excel_market_analysis",
@@ -286,7 +328,14 @@
     "coverAlt": "Illustrative cover for Market Customer Analysis (Excel)",
     "projectPath": "projects/market-customer-analysis/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available.",
+    "nl": {
+      "title": "Klantanalyse in Excel",
+      "description": "Klantgegevens analyseren met aandacht voor privacy en datamaskering.",
+      "approach": "Analyse in Excel.",
+      "result": "Klantinzichten met aandacht voor privacy.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "llm_interview_trainer",
@@ -323,7 +372,14 @@
     "coverAlt": "Illustrative cover for AI Interview Trainer",
     "projectPath": "projects/ai-interview-trainer/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available.",
+    "nl": {
+      "title": "AI-sollicitatietrainer",
+      "description": "Oefen sollicitatiegesprekken met een taalmodel, rolgerichte vragen, hints en feedback.",
+      "approach": "OpenAI API en webapp.",
+      "result": "Interactief oefenhulpmiddel voor kandidaten.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "llm_recipe_gen",
@@ -361,7 +417,14 @@
     "coverAlt": "Illustrative cover for AI Recipe Generator",
     "projectPath": "projects/ai-recipe-generator/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available.",
+    "nl": {
+      "title": "AI-receptgenerator",
+      "description": "Genereer recepten op basis van ingrediënten, keuken en dieetvoorkeuren, waaronder halal.",
+      "approach": "Taalmodel met Gradio en Streamlit.",
+      "result": "Gepersonaliseerde recepten.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "llm_slide_gen",
@@ -396,7 +459,14 @@
     "coverAlt": "Illustrative cover for Slide Prompt Builder",
     "projectPath": "projects/slide-prompt-builder/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available.",
+    "nl": {
+      "title": "Promptbouwer voor presentaties",
+      "description": "Maak gestructureerde prompts voor presentatiedia’s en begin zonder leeg canvas.",
+      "approach": "Taalmodel en prompt engineering.",
+      "result": "Gestructureerde dia-opzetten.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "llm_travel_planner",
@@ -433,7 +503,14 @@
     "coverAlt": "Illustrative cover for AI Travel Planner",
     "projectPath": "projects/ai-travel-planner/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available.",
+    "nl": {
+      "title": "AI-reisplanner",
+      "description": "Genereer reisroutes op basis van budget, groepsgrootte, reisstijl en accommodatie.",
+      "approach": "Taalmodel met planningsagent.",
+      "result": "Gedetailleerde reisplannen.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "plant_disease_classification",
@@ -475,7 +552,14 @@
     "websiteStatus": "Space running · potato model unverified",
     "websiteNote": "The Space was marked Running. The existing model has not been verified for potato-only inputs; use the external app only as the original general plant-classification project.",
     "websiteSource": "https://github.com/amr552/Plant_disease_classification/blob/main/README.md",
-    "websiteChecked": "2026-12-19"
+    "websiteChecked": "2026-12-19",
+    "nl": {
+      "title": "Classificatie van plantenziekten",
+      "description": "Classificeer bladfoto’s als gezond, echte meeldauw of roest met deep learning.",
+      "approach": "Datavoorbereiding, beeldvoorbewerking, modeltraining en Gradio.",
+      "result": "Beeldclassificatie met drie klassen en een gepubliceerde demolink.",
+      "demoNote": "Testen met uitsluitend aardappelbladeren is nog niet geverifieerd. Uploads zijn hier uitgeschakeld."
+    }
   },
   {
     "id": "stack_overflow_salary",
@@ -515,7 +599,14 @@
     "websiteStatus": "Page reachable · API disconnected",
     "websiteNote": "The original page loaded, but its prediction API reported a disconnected Flask server. It is not a verified working predictor.",
     "websiteSource": "https://github.com/amr552/stack_over_flow_preprocessing_ML-sklearn-/blob/main/README.md",
-    "websiteChecked": "2026-12-19"
+    "websiteChecked": "2026-12-19",
+    "nl": {
+      "title": "Stack Overflow-datawetenschap",
+      "description": "Een project voor datavoorbewerking en machine learning met Stack Overflow-gegevens.",
+      "approach": "Python en scikit-learn.",
+      "result": "Bronrepository en gepubliceerde pagina beschikbaar.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "retail_demand",
@@ -550,7 +641,14 @@
     "coverAlt": "Illustrative cover for Retail Demand & Inventory Optimization",
     "projectPath": "projects/retail-demand-forecasting/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available.",
+    "nl": {
+      "title": "Vraagvoorspelling en voorraadoptimalisatie",
+      "description": "Voorspel retailvraag om voorraad aan te vullen en overtollige voorraad te beperken.",
+      "approach": "Definieer het bedrijfsprobleem, bereid historische verkoopgegevens voor en ontwikkel voorspellingen.",
+      "result": "Doelstellingen en eerste ontwikkeling gedocumenteerd; modelprestaties nog niet vastgesteld.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "customer_churn",
@@ -584,7 +682,14 @@
     "coverAlt": "Illustrative cover for Customer Churn Modeling",
     "projectPath": "projects/customer-churn/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available.",
+    "nl": {
+      "title": "Klantverloop modelleren",
+      "description": "Onderzoek klantverloop als classificatieprobleem.",
+      "approach": "Bekijk datavoorbewerking en modellering in de bronbestanden.",
+      "result": "Bronrepository beschikbaar; eindresultaten niet onafhankelijk beoordeeld.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "faster_rcnn",
@@ -618,7 +723,14 @@
     "coverAlt": "Illustrative cover for Faster R-CNN Exploration",
     "projectPath": "projects/faster-rcnn/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available.",
+    "nl": {
+      "title": "Faster R-CNN-experiment",
+      "description": "Onderzoek objectdetectie met Faster R-CNN.",
+      "approach": "Bekijk implementatie en experimenten in de repository.",
+      "result": "Repository beschikbaar; benchmarkresultaten niet geverifieerd.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "kestrel_bi",
@@ -653,7 +765,14 @@
     "coverAlt": "Illustrative cover for Web BI Platform (Kestrel — working name)",
     "projectPath": "projects/kestrel-bi/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available.",
+    "nl": {
+      "title": "Web-BI-platform (Kestrel — werknaam)",
+      "description": "Een webgebaseerd BI-platform voor gegevensupload, modellering en rapportage.",
+      "approach": "Ontwikkel functies voor upload, datamodellering, rapportage en werkruimtes.",
+      "result": "Functies van fase 1 zijn gedocumenteerd.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "crystal_call",
@@ -688,7 +807,14 @@
     "coverAlt": "Illustrative cover for Crystal Call — Peer-to-Peer Calling",
     "projectPath": "projects/crystal-call/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "The README provides GitHub Pages deployment instructions but does not confirm a deployed URL. Source code is available."
+    "websiteNote": "The README provides GitHub Pages deployment instructions but does not confirm a deployed URL. Source code is available.",
+    "nl": {
+      "title": "Crystal Call — peer-to-peer bellen",
+      "description": "Browsergebaseerd peer-to-peer bellen met deelbare verbindings-ID’s.",
+      "approach": "WebRTC en PeerJS-signalisatie.",
+      "result": "Repository met belervaring en statische implementatie.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "children_missions",
@@ -725,7 +851,14 @@
     "coverAlt": "Illustrative cover for Children Mission Tracker",
     "projectPath": "projects/children-mission-tracker/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available.",
+    "nl": {
+      "title": "Takenplanner voor kinderen",
+      "description": "Responsieve meertalige app voor het organiseren van dagelijkse taken.",
+      "approach": "Lokale browseropslag en slepen en neerzetten.",
+      "result": "Frontendapplicatie gedocumenteerd in de repository.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "python_expedition",
@@ -760,7 +893,14 @@
     "coverAlt": "Illustrative cover for Python Expedition — Learning Labs",
     "projectPath": "projects/python-expedition/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available.",
+    "nl": {
+      "title": "Python Expedition — oefenlabs",
+      "description": "Python-opdrachten voor beginners en een Snake-eindproject voor een programmeercursus.",
+      "approach": "Gestructureerde opdrachten, startcode en praktisch eindproject.",
+      "result": "Verzameling oefeningen en projectinstructies.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "java_ecommerce",
@@ -793,7 +933,14 @@
     "coverAlt": "Illustrative cover for Java E-Commerce Application",
     "projectPath": "projects/java-ecommerce/",
     "websiteStatus": "No published URL found",
-    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available.",
+    "nl": {
+      "title": "Java e-commerceapplicatie",
+      "description": "Java-applicatie voor eenvoudige webwinkelfuncties met klant- en eigenaarstoegang.",
+      "approach": "Java en Maven.",
+      "result": "Lokaal uitvoerbaar project met installatie-instructies.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   },
   {
     "id": "ai_documentary_studio",
@@ -832,6 +979,13 @@
     "websiteStatus": "Documented · access not verified",
     "websiteNote": "This is the app URL documented by the repository. Access could not be verified because the Google sign-in step was unavailable.",
     "websiteSource": "https://github.com/amr552/AI-Islamic-Historical-Documentary-studio/blob/main/README.md",
-    "websiteChecked": "2026-12-19"
+    "websiteChecked": "2026-12-19",
+    "nl": {
+      "title": "AI-studio voor historische documentaires",
+      "description": "Experimentele app voor ondersteuning bij het maken van historische documentaires.",
+      "approach": "AI Studio-prototype met Gemini API.",
+      "result": "Lokale installatie gedocumenteerd; openbare API-toegang niet geverifieerd.",
+      "demoNote": "Een openbare interactieve demo is niet bevestigd. Raadpleeg de broncode."
+    }
   }
 ]

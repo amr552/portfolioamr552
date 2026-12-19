@@ -20,7 +20,7 @@ const auth={session:()=>session,signin:async(email,password)=>accept(await reque
 const reviewCols='id,project_id,reviewer_display,rating,body,language,consent,status,created_at';
 const api=(table,query='',options={})=>request('/rest/v1/'+table+(query?'?'+query:''),options);
 const rpc=(name,body)=>request('/rest/v1/rpc/'+name,{method:'POST',body,auth:true});
-const normalize=row=>({...row.data,id:row.id,kind:row.kind,company_id:row.company_id,published:row.published,archived:row.archived,featured:row.featured});
+const normalize=row=>({...row.data,id:row.id,kind:row.kind,company_id:row.company_id,published:row.published,archived:row.archived,featured:row.featured,reviews_enabled:row.reviews_enabled===true});
 async function publicData(){
  if(!enabled){const r=await fetch('assets/data/projects.json?v=4',{cache:'no-cache'});if(!r.ok)throw Error('Catalog unavailable');return {projects:(await r.json()).map(p=>({...p,kind:'portfolio'})),companies:[],reviews:[]}}
  const [p,c,r]=await Promise.all([api('basira_projects','select=*&published=eq.true&archived=eq.false&order=featured.desc,id.asc'),api('basira_companies','select=*&public_consent=eq.true'),api('basira_reviews','select='+reviewCols+'&status=eq.approved&consent=eq.true&order=created_at.desc')]);return {projects:p.map(normalize),companies:c,reviews:r}
@@ -28,7 +28,7 @@ async function publicData(){
 async function adminData(){if(!await auth.admin())throw Error('Administrator access required.');const [p,c,r]=await Promise.all([api('basira_projects','select=*&order=updated_at.desc',{auth:true}),api('basira_companies','select=*&order=name',{auth:true}),api('basira_reviews','select='+reviewCols+'&order=created_at.desc',{auth:true})]);return {projects:p.map(normalize),companies:c,reviews:r}}
 const eq=id=>'id=eq.'+encodeURIComponent(id);
 async function write(table,body,id){return api(table,id?eq(id):'',{method:id?'PATCH':'POST',auth:true,body,prefer:'return=representation'})}
-async function saveProject(p,existing){const {id,kind,company_id,published,archived,featured,...data}=p;return write('basira_projects',{id,kind,company_id:company_id||null,published:!!published,archived:!!archived,featured:!!featured,data,updated_at:new Date().toISOString()},existing?id:null)}
+async function saveProject(p,existing){const {id,kind,company_id,published,archived,featured,reviews_enabled,...data}=p;return write('basira_projects',{id,kind,company_id:company_id||null,published:!!published,archived:!!archived,featured:!!featured,reviews_enabled:kind==='client'&&reviews_enabled===true,data,updated_at:new Date().toISOString()},existing?id:null)}
 async function patchProject(id,body){return write('basira_projects',{...body,updated_at:new Date().toISOString()},id)}
 const submitReview=body=>api('basira_reviews','',{method:'POST',auth:true,body,prefer:'return=minimal'});
 root.BasiraData={enabled,auth,publicData,adminData,saveProject,patchProject,saveCompany:(body,id)=>write('basira_companies',body,id),moderate:(id,status)=>api('basira_reviews',eq(id),{method:'PATCH',auth:true,body:{status},prefer:'return=minimal'}),invite:(pid,em,active)=>rpc('basira_set_invite',{pid,em,active}),submitReview};

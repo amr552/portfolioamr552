@@ -11,9 +11,10 @@ create table public.basira_companies(
 create table public.basira_projects(
  id text primary key check(id ~ '^[A-Za-z0-9_-]+$'), kind text not null default 'portfolio' check(kind in ('portfolio','client')),
  published boolean not null default false, archived boolean not null default false,
- featured boolean not null default false, company_id uuid references public.basira_companies(id),
+ featured boolean not null default false, reviews_enabled boolean not null default false, company_id uuid references public.basira_companies(id),
  data jsonb not null check(jsonb_typeof(data)='object'), updated_at timestamptz not null default now(),
- check(kind='portfolio' and company_id is null or kind='client' and company_id is not null)
+ check(kind='portfolio' and company_id is null or kind='client' and company_id is not null),
+ constraint basira_reviews_client_only check (not reviews_enabled or kind='client')
 );
 create table basira_private.review_invites(
  project_id text references public.basira_projects(id), email text not null check(email=lower(email)), enabled boolean not null default true,
@@ -39,7 +40,7 @@ $$;
 create function basira_private.can_review(pid text) returns boolean language sql stable security definer set search_path='' as $$
  select exists(select 1 from auth.users u join basira_private.review_invites i on i.email=lower(u.email)
  join public.basira_projects p on p.id=i.project_id join public.basira_companies c on c.id=p.company_id
- where u.id=auth.uid() and u.email_confirmed_at is not null and i.project_id=pid and i.enabled and p.kind='client' and p.published and not p.archived and c.public_consent);
+ where u.id=auth.uid() and u.email_confirmed_at is not null and i.project_id=pid and i.enabled and p.kind='client' and p.published and not p.archived and p.reviews_enabled and c.public_consent);
 $$;
 create function public.basira_admin_status() returns boolean language sql stable security invoker set search_path='' as $$select basira_private.is_admin()$$;
 create function public.basira_review_status(pid text) returns boolean language sql stable security invoker set search_path='' as $$select basira_private.can_review(pid)$$;
@@ -67,7 +68,7 @@ create policy companies_public on public.basira_companies for select to anon,aut
 create policy companies_admin on public.basira_companies for all to authenticated using((select basira_private.is_admin())) with check((select basira_private.is_admin()));
 create policy projects_public on public.basira_projects for select to anon,authenticated using(published and not archived and (kind='portfolio' or exists(select 1 from public.basira_companies c where c.id=company_id and c.public_consent)));
 create policy projects_admin on public.basira_projects for all to authenticated using((select basira_private.is_admin())) with check((select basira_private.is_admin()));
-create policy reviews_public on public.basira_reviews for select to anon,authenticated using(status='approved' and consent and exists(select 1 from public.basira_projects p join public.basira_companies c on c.id=p.company_id where p.id=project_id and p.kind='client' and p.published and not p.archived and c.public_consent));
+create policy reviews_public on public.basira_reviews for select to anon,authenticated using(status='approved' and consent and exists(select 1 from public.basira_projects p join public.basira_companies c on c.id=p.company_id where p.id=project_id and p.kind='client' and p.published and not p.archived and p.reviews_enabled and c.public_consent));
 create policy reviews_admin on public.basira_reviews for select to authenticated using((select basira_private.is_admin()));
 create policy reviews_own on public.basira_reviews for select to authenticated using(user_id=(select auth.uid()));
 create policy reviews_submit on public.basira_reviews for insert to authenticated with check(user_id=(select auth.uid()) and status='pending' and consent and basira_private.can_review(project_id));

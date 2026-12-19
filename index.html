@@ -13,6 +13,7 @@
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="stylesheet" href="assets/css/hub-v2.css">
+    <link rel="stylesheet" href="assets/css/case-v3.css">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -107,12 +108,12 @@
                 <div class="hub-intro">
                     <div>
                         <h2 id="hub-title">Basira Project Hub</h2>
-                        <p>Explore real projects in data, AI and software. Open any project to explore its details, source code and guided interactive demos where available.</p>
+                        <p>Explore case studies, project evidence, guided interactive demos and original application websites across data, AI and software.</p>
                     </div>
                     <div class="hub-counts" aria-label="Project counts">
                         <div><strong id="hub-total">—</strong><span>Projects</span></div>
                         <div><strong id="hub-demos">—</strong><span>Guided demos</span></div>
-                        <div><strong id="hub-streamlit">—</strong><span>Categories</span></div>
+                        <div><strong id="hub-streamlit">—</strong><span>Original websites</span></div>
                     </div>
                 </div>
                 <div class="hub-warm" id="hub-warm" hidden>
@@ -122,7 +123,7 @@
                 <div class="hub-controls">
                     <div class="hub-control-row">
                         <label class="hub-search"><span>Search projects</span><input type="search" id="project-search" placeholder="Name, skill, tool or topic…" autocomplete="off"></label>
-                        <label class="hub-select"><span>Availability</span><select id="hub-availability"><option value="all">All projects</option><option value="demo">Guided interactive demo</option><option value="source">Project details / source</option><option value="development">In development</option></select></label>
+                        <label class="hub-select"><span>Availability</span><select id="hub-availability"><option value="all">All projects</option><option value="demo">Guided interactive demo</option><option value="website">Original website</option><option value="source">Source only</option><option value="development">In development</option></select></label>
                         <label class="hub-select"><span>Sort by</span><select id="hub-sort"><option value="featured">Featured first</option><option value="title">Name A–Z</option><option value="category">Category</option></select></label>
                     </div>
                     <div id="project-filters" class="hub-categories" aria-label="Filter by project category"></div>
@@ -196,14 +197,10 @@
         </div>
     </div>
 
-    <dialog id="hub-dialog" class="hub-dialog" aria-labelledby="hub-dialog-title">
-        <div class="hub-dialog-head"><div><p id="hub-dialog-category" class="hub-eyebrow"></p><h2 id="hub-dialog-title">Project details</h2></div><button id="hub-dialog-close" class="hub-secondary" type="button" aria-label="Close project">Close</button></div>
-        <div id="hub-dialog-content" class="hub-dialog-content"></div>
-        <div id="hub-demo-stage" class="hub-demo-stage" hidden></div>
-    </dialog>
     <script src="assets/js/demo-v2.1.js"></script>
-    <script src="assets/js/hub-v2.1.js"></script>
-    <script src="assets/js/main-v2.js"></script>
+    <script src="assets/js/project-common-v3.js"></script>
+    <script src="assets/js/hub-v3.js"></script>
+    <script src="assets/js/main-v3.js"></script>
 </body>
 
 </html>

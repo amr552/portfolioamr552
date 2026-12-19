@@ -1,328 +1,721 @@
 [
-    {
-        "id": "analyzsisproject1",
-        "title": "Car Crash Analysis Dashboard",
-        "description": "Accidents are primarily driven by driver distraction. Analysis highlights high-risk areas like Brooklyn West and seasonal trends.",
-        "approach": "PowerQuery -> PowerBI Dashboard",
-        "result": "Identified significant crash causes and preventive insights.",
-        "tags": [
-            "Data Analysis",
-            "Dashboard",
-            "PowerBI",
-            "Data Science"
-        ],
-        "category": "DS&DA",
-        "tech": [
-            "PowerQuery",
-            "PowerBI",
-            "Excel"
-        ],
-        "date": "2025-10",
-        "status": "Completed",
-        "image": "assets/images/car_crashes_analysis.png",
-        "links": {
-            "github": "https://github.com/amr552/Analyzing-Crash-Causes",
-            "demo": "https://hwnmvk2yfjex8vmuesooij.streamlit.app/",
-            "linkedin": "https://www.linkedin.com/posts/amr552_i-hesitated-to-repost-the-same-project-and-activity-7383083223288885248-bkni?utm_source=share&utm_medium=member_desktop&rcm=ACoAADBwnvIBvtS-YqbtgYoxJ0EQH3yvz0Ns0xo"
-        },
-        "featured": true
+  {
+    "id": "analyzsisproject1",
+    "title": "Car Crash Analysis Dashboard",
+    "description": "Explore patterns in New York City road crashes, including contributing factors, location, season and peak versus off-peak periods.",
+    "approach": "Python data cleaning, Excel feature preparation, Power Query and Power BI reporting.",
+    "result": "Identified distraction as a major reported contributing factor and explored geographic and seasonal patterns.",
+    "tags": [
+      "Data Analysis",
+      "Dashboard",
+      "PowerBI",
+      "Data Science"
+    ],
+    "category": "DS&DA",
+    "tech": [
+      "Python",
+      "Power Query",
+      "Power BI",
+      "Excel"
+    ],
+    "date": "2025-10",
+    "status": "Completed",
+    "image": "assets/images/car_crashes_analysis.png",
+    "links": {
+      "github": "https://github.com/amr552/Analyzing-Crash-Causes",
+      "linkedin": "https://www.linkedin.com/posts/amr552_i-hesitated-to-repost-the-same-project-and-activity-7383083223288885248-bkni?utm_source=share&utm_medium=member_desktop&rcm=ACoAADBwnvIBvtS-YqbtgYoxJ0EQH3yvz0Ns0xo"
     },
-    {
-        "id": "sales_analysis_python_project2",
-        "title": "Sales Analysis Dashboard",
-        "description": "Comprehensive sales analysis by year, sector, and other parameters. Interactive dashboard built with Python.",
-        "approach": "Python -> Streamlit",
-        "result": "Dashboard created successfully.",
-        "tags": [
-            "Data Analysis",
-            "Dashboard",
-            "Data Science",
-            "Python"
-        ],
-        "category": "DS&DA",
-        "tech": [
-            "Python",
-            "NumPy",
-            "Pandas",
-            "Matplotlib",
-            "Seaborn",
-            "Streamlit"
-        ],
-        "date": "2025-10",
-        "status": "Completed",
-        "image": "assets\\images\\Sales pipeline.png",
-        "links": {
-            "github": "https://exdkc9bhlltxnwp2nqengp.streamlit.app/",
-            "demo": "https://hwnmvk2yfjex8vmuesooij.streamlit.app/"
-        },
-        "featured": true
+    "featured": true,
+    "hubCategory": "Data Analytics",
+    "demoPlatform": "",
+    "demoNote": "Original Power BI Desktop report is documented; a public interactive report has not been confirmed.",
+    "hubStatus": "Completed",
+    "tryIt": "Review the report screenshot and the source analysis. A public Power BI embed or a web reconstruction is a next step."
+  },
+  {
+    "id": "sales_analysis_python_project2",
+    "title": "Sales Analysis Dashboard",
+    "description": "Comprehensive sales analysis by year, sector, and other parameters. Interactive dashboard built with Python.",
+    "approach": "Python -> Streamlit",
+    "result": "Dashboard created successfully.",
+    "tags": [
+      "Data Analysis",
+      "Dashboard",
+      "Data Science",
+      "Python"
+    ],
+    "category": "DS&DA",
+    "tech": [
+      "Python",
+      "NumPy",
+      "Pandas",
+      "Matplotlib",
+      "Seaborn",
+      "Streamlit"
+    ],
+    "date": "2025-10",
+    "status": "Completed",
+    "image": "assets/images/Sales pipeline.png",
+    "links": {
+      "github": "https://github.com/amr552/CRM-Sales-Opportunities",
+      "demo": "https://exdkc9bhlltxnwp2nqengp.streamlit.app/"
     },
-    {
-        "id": "UK_Railway_streamlit_project3",
-        "title": "National Rail Sales Dashboard",
-        "description": "Explores railway sales and operational data. visualized routes, revenue, and delays.",
-        "approach": "Python -> Streamlit",
-        "result": "Interactive visualization of rail performance.",
-        "tags": [
-            "Data Analysis",
-            "Dashboard",
-            "Data Science"
-        ],
-        "category": "DS&DA",
-        "tech": [
-            "Python",
-            "NumPy",
-            "Pandas",
-            "Matplotlib",
-            "seaborn",
-            "streamlit"
-        ],
-        "date": "2024-01",
-        "status": "Completed",
-        "image": "assets\\images\\UK_Train_performance.png",
-        "links": {
-            "github": "https://github.com/amr552/UK-Rail-/tree/main",
-            "demo": "https://pdxgl7tx9y5gbqyrdncawc.streamlit.app/"
-        },
-        "featured": true
+    "featured": true,
+    "hubCategory": "Data Analytics",
+    "demoPlatform": "Streamlit",
+    "demoNote": "Duplicate of CRM Sales Opportunities.",
+    "hubStatus": "Completed",
+    "hubHidden": true
+  },
+  {
+    "id": "UK_Railway_streamlit_project3",
+    "title": "UK National Rail Performance",
+    "description": "An interactive dashboard for railway sales, popular routes, revenue, delays and refunds.",
+    "approach": "Object-oriented Python data preparation and interactive Streamlit visualizations.",
+    "result": "Explore route and ticket revenue, peak travel times and on-time performance.",
+    "tags": [
+      "Data Analysis",
+      "Dashboard",
+      "Data Science"
+    ],
+    "category": "DS&DA",
+    "tech": [
+      "Python",
+      "NumPy",
+      "Pandas",
+      "Matplotlib",
+      "seaborn",
+      "streamlit"
+    ],
+    "date": "2024-01",
+    "status": "Completed",
+    "image": "assets/images/UK_Train_performance.png",
+    "links": {
+      "github": "https://github.com/amr552/UK-Rail-",
+      "demo": "https://pdxgl7tx9y5gbqyrdncawc.streamlit.app/"
     },
-    {
-        "id": "tips_prediction_project4",
-        "title": "Tips Prediction ML",
-        "description": "Estimates recommended tips based on bill details. Includes feature impact analysis.",
-        "approach": "Machine Learning -> Streamlit App",
-        "result": "Model deployed with user interface.",
-        "tags": [
-            "Machine Learning",
-            "Dashboard",
-            "Data Science",
-            "Python"
-        ],
-        "category": "ML&CV",
-        "tech": [
-            "Python",
-            "Scikit-learn",
-            "Pandas",
-            "Streamlit"
-        ],
-        "date": "2024-01",
-        "status": "Completed",
-        "image": "assets/images/tips_prediction.png",
-        "links": {
-            "github": "https://github.com/amr552/tips-prediction-Machine-learning-",
-            "demo": "https://hwnmvk2yfjex8vmuesooij.streamlit.app/"
-        },
-        "featured": true
+    "featured": true,
+    "hubCategory": "Data Analytics",
+    "demoPlatform": "Streamlit",
+    "demoNote": "App URL documented in the project repository. Hosting availability may vary.",
+    "hubStatus": "Completed",
+    "tryIt": "Use the sample data or upload a CSV, then explore route revenue, peak travel times and delay groups."
+  },
+  {
+    "id": "tips_prediction_project4",
+    "title": "Tips Prediction ML",
+    "description": "Estimates recommended tips based on bill details. Includes feature impact analysis.",
+    "approach": "Machine Learning -> Streamlit App",
+    "result": "Model deployed with user interface.",
+    "tags": [
+      "Machine Learning",
+      "Dashboard",
+      "Data Science",
+      "Python"
+    ],
+    "category": "ML&CV",
+    "tech": [
+      "Python",
+      "Scikit-learn",
+      "Pandas",
+      "Streamlit"
+    ],
+    "date": "2024-01",
+    "status": "Completed",
+    "image": "assets/images/tips_prediction.png",
+    "links": {
+      "github": "https://github.com/amr552/tips-prediction-Machine-learning-",
+      "demo": "https://hwnmvk2yfjex8vmuesooij.streamlit.app/"
     },
-    {
-        "id": "car_price_ml",
-        "title": "Car Price Prediction",
-        "description": "Predicts used car selling prices using an Extra Trees Regressor model. Features robust preprocessing and an interactive Streamlit UI.",
-        "approach": "Extra Trees Regressor -> Streamlit",
-        "result": "Accurate price estimation with real-time inference.",
-        "tags": [
-            "Machine Learning",
-            "ML",
-            "Data Science"
-        ],
-        "category": "ML&CV",
-        "tech": [
-            "Python",
-            "Scikit-learn",
-            "Pandas",
-            "Streamlit",
-            "ExtraTreesRegressor"
-        ],
-        "date": "2025-01",
-        "status": "Completed",
-        "image": "assets/images/car-price-prediction.png",
-        "links": {
-            "github": "https://github.com/amr552/car_price_prediction_ML_model",
-            "demo": "https://carpricepredictionmlmodel-gqpfs42t2efevhkspnavfu.streamlit.app/"
-        },
-        "featured": false
+    "featured": true,
+    "hubCategory": "Machine Learning",
+    "demoPlatform": "Streamlit",
+    "demoNote": "App URL documented in the project repository. Hosting availability may vary.",
+    "hubStatus": "Completed",
+    "tryIt": "Enter guest and visit details to estimate a tip and inspect feature impact. The demo can save and export previous predictions."
+  },
+  {
+    "id": "car_price_ml",
+    "title": "Car Price Prediction",
+    "description": "Predicts used car selling prices using an Extra Trees Regressor model. Features robust preprocessing and an interactive Streamlit UI.",
+    "approach": "Extra Trees Regressor -> Streamlit",
+    "result": "A trained Extra Trees regression model with a Streamlit inference interface.",
+    "tags": [
+      "Machine Learning",
+      "ML",
+      "Data Science"
+    ],
+    "category": "ML&CV",
+    "tech": [
+      "Python",
+      "Scikit-learn",
+      "Pandas",
+      "Streamlit",
+      "ExtraTreesRegressor"
+    ],
+    "date": "2025-01",
+    "status": "Completed",
+    "image": "assets/images/car-price-prediction.png",
+    "links": {
+      "github": "https://github.com/amr552/car_price_prediction_ML_model",
+      "demo": "https://carpricepredictionmlmodel-gqpfs42t2efevhkspnavfu.streamlit.app/"
     },
-    {
-        "id": "pizza_price_ml",
-        "title": "Pizza Price Prediction",
-        "description": "ML app for predicting pizza prices based on recipe parameters using Random Forest Regression.",
-        "approach": "Random Forest -> Streamlit",
-        "result": "High accuracy price prediction model.",
-        "tags": [
-            "Machine Learning",
-            "ML",
-            "Data Science"
-        ],
-        "category": "ML&CV",
-        "tech": [
-            "Python",
-            "Scikit-learn",
-            "Random Forest",
-            "Streamlit"
-        ],
-        "date": "2025-01",
-        "status": "Completed",
-        "image": "assets/images/Pizza Price Prediction.png",
-        "links": {
-            "github": "https://github.com/amr552/pizzapricepredictionregapp",
-            "demo": "https://pizzaprice.streamlit.app/"
-        },
-        "featured": false
+    "featured": true,
+    "hubCategory": "Machine Learning",
+    "demoPlatform": "Streamlit",
+    "demoNote": "App URL documented in the project repository. Hosting availability may vary.",
+    "hubStatus": "Completed",
+    "tryIt": "Enter a car’s characteristics and submit the form to get a model-estimated selling price."
+  },
+  {
+    "id": "pizza_price_ml",
+    "title": "Pizza Price Prediction",
+    "description": "ML app for predicting pizza prices based on recipe parameters using Random Forest Regression.",
+    "approach": "Random Forest -> Streamlit",
+    "result": "A Random Forest regression model served through a Streamlit interface.",
+    "tags": [
+      "Machine Learning",
+      "ML",
+      "Data Science"
+    ],
+    "category": "ML&CV",
+    "tech": [
+      "Python",
+      "Scikit-learn",
+      "Random Forest",
+      "Streamlit"
+    ],
+    "date": "2025-01",
+    "status": "Completed",
+    "image": "assets/images/Pizza Price Prediction.png",
+    "links": {
+      "github": "https://github.com/amr552/pizzapricepredictionregapp",
+      "demo": "https://pizzaprice.streamlit.app/"
     },
-    {
-        "id": "crm_sales_opp",
-        "title": "CRM Sales Opportunities",
-        "description": "Analysis of sales opportunities and pipeline performance.",
-        "approach": "Python -> Streamlit",
-        "result": "Actionable sales insights.",
-        "tags": [
-            "Data Analysis",
-            "Dashboard",
-            "CRM"
-        ],
-        "category": "DS&DA",
-        "tech": [
-            "Python",
-            "Streamlit",
-            "Pandas"
-        ],
-        "date": "2025-01",
-        "status": "Completed",
-        "image": "assets/images/CRM Sales Opportunities.png",
-        "links": {
-            "github": "https://github.com/amr552/CRM-Sales-Opportunities"
-        },
-        "featured": false
+    "featured": false,
+    "hubCategory": "Machine Learning",
+    "demoPlatform": "Streamlit",
+    "demoNote": "App URL documented in the project repository. Hosting availability may vary.",
+    "hubStatus": "Completed",
+    "tryIt": "Enter pizza-related features and run the model to estimate a price."
+  },
+  {
+    "id": "crm_sales_opp",
+    "title": "CRM Sales Opportunities Dashboard",
+    "description": "Explore sales opportunities and pipeline performance across years and sectors.",
+    "approach": "Python data analysis with an interactive Streamlit interface.",
+    "result": "A dashboard for exploring sales and opportunity patterns.",
+    "tags": [
+      "Data Analysis",
+      "Dashboard",
+      "CRM"
+    ],
+    "category": "DS&DA",
+    "tech": [
+      "Python",
+      "Streamlit",
+      "Pandas"
+    ],
+    "date": "2025-01",
+    "status": "Completed",
+    "image": "assets/images/CRM Sales Opportunities.png",
+    "links": {
+      "github": "https://github.com/amr552/CRM-Sales-Opportunities",
+      "demo": "https://exdkc9bhlltxnwp2nqengp.streamlit.app/"
     },
-    {
-        "id": "excel_market_analysis",
-        "title": "Market Customer Analysis (Excel)",
-        "description": "Analysis of customer dataset with focus on data privacy mechanism (masking) and insights.",
-        "approach": "Excel Analysis",
-        "result": "Privacy-aware customer insights.",
-        "tags": [
-            "Data Analysis",
-            "Excel",
-            "Data Privacy"
-        ],
-        "category": "DS&DA",
-        "tech": [
-            "Excel",
-            "Data Analysis"
-        ],
-        "date": "2024-12",
-        "status": "Completed",
-        "image": "assets/images/Market Customer Analysis.png",
-        "links": {
-            "github": "https://github.com/amr552/analysis-by-excel-on-Market-s-Customer-dataset"
-        },
-        "featured": false
+    "featured": true,
+    "hubCategory": "Data Analytics",
+    "demoPlatform": "Streamlit",
+    "demoNote": "App URL documented in the project README.",
+    "hubStatus": "Completed",
+    "tryIt": "Choose a year, sector or other available filters to explore opportunities and sales patterns."
+  },
+  {
+    "id": "excel_market_analysis",
+    "title": "Market Customer Analysis (Excel)",
+    "description": "Analysis of customer dataset with focus on data privacy mechanism (masking) and insights.",
+    "approach": "Excel Analysis",
+    "result": "Privacy-aware customer insights.",
+    "tags": [
+      "Data Analysis",
+      "Excel",
+      "Data Privacy"
+    ],
+    "category": "DS&DA",
+    "tech": [
+      "Excel",
+      "Data Analysis"
+    ],
+    "date": "2024-12",
+    "status": "Completed",
+    "image": "assets/images/Market Customer Analysis.png",
+    "links": {
+      "github": "https://github.com/amr552/analysis-by-excel-on-Market-s-Customer-dataset"
     },
-    {
-        "id": "llm_interview_trainer",
-        "title": "AI Interview Trainer",
-        "description": "LLM-powered interview practice app. Features role-based questions, active recall hints, and senior-level feedback.",
-        "approach": "OpenAI API -> Web App",
-        "result": "Interactive study tool for candidates.",
-        "tags": [
-            "Agentic AI",
-            "LLM",
-            "Generative AI",
-            "NLP"
-        ],
-        "category": "Agentic AI & Side Hustle",
-        "tech": [
-            "Python",
-            "OpenAI API",
-            "Streamlit",
-            "Agentic AI"
-        ],
-        "date": "2025-01",
-        "status": "Completed",
-        "image": "assets/images/LLM_powered_Interview_questions.png",
-        "links": {
-            "github": "https://github.com/amr552/LLM_powered_Interview_questions"
-        },
-        "featured": true
+    "featured": false,
+    "hubCategory": "Data Analytics",
+    "demoPlatform": "",
+    "demoNote": "",
+    "hubStatus": "Completed",
+    "tryIt": "View the original workbook analysis, privacy masking approach and available screenshots."
+  },
+  {
+    "id": "llm_interview_trainer",
+    "title": "AI Interview Trainer",
+    "description": "LLM-powered interview practice app. Features role-based questions, active recall hints, and senior-level feedback.",
+    "approach": "OpenAI API -> Web App",
+    "result": "Interactive study tool for candidates.",
+    "tags": [
+      "Agentic AI",
+      "LLM",
+      "Generative AI",
+      "NLP"
+    ],
+    "category": "Agentic AI & Side Hustle",
+    "tech": [
+      "Python",
+      "OpenAI API",
+      "Streamlit",
+      "Agentic AI"
+    ],
+    "date": "2025-01",
+    "status": "Completed",
+    "image": "assets/images/LLM_powered_Interview_questions.png",
+    "links": {
+      "github": "https://github.com/amr552/LLM_powered_Interview_questions"
     },
-    {
-        "id": "llm_recipe_gen",
-        "title": "AI Recipe Generator",
-        "description": "Generates recipes based on ingredients and cuisine. Features dietary restrictions (Halal) and dual UI (Gradio/Streamlit).",
-        "approach": "LLM -> Gradio/Streamlit",
-        "result": "Customized recipe generation.",
-        "tags": [
-            "Agentic AI",
-            "LLM",
-            "Generative AI",
-            "Apps"
-        ],
-        "category": "Agentic AI & Side Hustle",
-        "tech": [
-            "Python",
-            "OpenAI API",
-            "Gradio",
-            "Streamlit",
-            "Agentic AI"
-        ],
-        "date": "2025-01",
-        "status": "Completed",
-        "image": "assets/images/AI Recipe Generator.png",
-        "links": {
-            "github": "https://github.com/amr552/LLM_AI_powered_reciepe_app"
-        },
-        "featured": false
+    "featured": true,
+    "hubCategory": "Generative AI & NLP",
+    "demoPlatform": "",
+    "demoNote": "The source project is available. A public API-backed demo has not been confirmed; deployment requires a protected API key and a usage budget.",
+    "hubStatus": "Completed",
+    "tryIt": "Review the documented workflow: choose a role, difficulty and topic; generate practice questions; reveal answers after attempting them."
+  },
+  {
+    "id": "llm_recipe_gen",
+    "title": "AI Recipe Generator",
+    "description": "Generates recipes based on ingredients and cuisine. Features dietary restrictions (Halal) and dual UI (Gradio/Streamlit).",
+    "approach": "LLM -> Gradio/Streamlit",
+    "result": "Customized recipe generation.",
+    "tags": [
+      "Agentic AI",
+      "LLM",
+      "Generative AI",
+      "Apps"
+    ],
+    "category": "Agentic AI & Side Hustle",
+    "tech": [
+      "Python",
+      "OpenAI API",
+      "Gradio",
+      "Streamlit",
+      "Agentic AI"
+    ],
+    "date": "2025-01",
+    "status": "Completed",
+    "image": "assets/images/AI Recipe Generator.png",
+    "links": {
+      "github": "https://github.com/amr552/LLM_AI_powered_reciepe_app"
     },
-    {
-        "id": "llm_slide_gen",
-        "title": "Slide Prompt Builder",
-        "description": "AI tool to produce structured prompts for presentation slides. Solves the 'blank canvas' problem for slide creation.",
-        "approach": "LLM -> Prompt Engineering",
-        "result": "Structured slide outlines.",
-        "tags": [
-            "Agentic AI",
-            "LLM",
-            "Productivity"
-        ],
-        "category": "Agentic AI & Side Hustle",
-        "tech": [
-            "Python",
-            "OpenAI API",
-            "Prompt Engineering"
-        ],
-        "date": "2025-01",
-        "status": "Completed",
-        "image": "assets/images/LLM Slide Builder.png",
-        "links": {
-            "github": "https://github.com/amr552/LLM_AI_powered_Slide_generator"
-        },
-        "featured": false
+    "featured": false,
+    "hubCategory": "Generative AI & NLP",
+    "demoPlatform": "",
+    "demoNote": "The source project is available. A public API-backed demo has not been confirmed; deployment requires a protected API key and a usage budget.",
+    "hubStatus": "Completed",
+    "tryIt": "Review the documented ingredient-based recipe workflow, including cuisine, servings and dietary preferences."
+  },
+  {
+    "id": "llm_slide_gen",
+    "title": "Slide Prompt Builder",
+    "description": "AI tool to produce structured prompts for presentation slides. Solves the 'blank canvas' problem for slide creation.",
+    "approach": "LLM -> Prompt Engineering",
+    "result": "Structured slide outlines.",
+    "tags": [
+      "Agentic AI",
+      "LLM",
+      "Productivity"
+    ],
+    "category": "Agentic AI & Side Hustle",
+    "tech": [
+      "Python",
+      "OpenAI API",
+      "Prompt Engineering"
+    ],
+    "date": "2025-01",
+    "status": "Completed",
+    "image": "assets/images/LLM Slide Builder.png",
+    "links": {
+      "github": "https://github.com/amr552/LLM_AI_powered_Slide_generator"
     },
-    {
-        "id": "llm_travel_planner",
-        "title": "AI Travel Planner",
-        "description": "Budget-aware travel itinerary generator. Handles group size, travel style, and accommodation preferences.",
-        "approach": "LLM -> Plannning Agent",
-        "result": "Detailed travel plans.",
-        "tags": [
-            "Agentic AI",
-            "LLM",
-            "Travel Tech"
-        ],
-        "category": "Agentic AI & Side Hustle",
-        "tech": [
-            "Python",
-            "OpenAI API",
-            "Streamlit",
-            "Gradio",
-            "Agentic AI"
-        ],
-        "date": "2025-01",
-        "status": "Completed",
-        "image": "assets/images/LLM AI Travel Planner.png",
-        "links": {
-            "github": "https://github.com/amr552/LLM_AI_powered_Travel_planner"
-        },
-        "featured": true
-    }
+    "featured": false,
+    "hubCategory": "Generative AI & NLP",
+    "demoPlatform": "",
+    "demoNote": "The source project is available. A public API-backed demo has not been confirmed; deployment requires a protected API key and a usage budget.",
+    "hubStatus": "Completed",
+    "tryIt": "Review the guided prompt workflow and optional AI-generated slide-outline mode."
+  },
+  {
+    "id": "llm_travel_planner",
+    "title": "AI Travel Planner",
+    "description": "Budget-aware travel itinerary generator. Handles group size, travel style, and accommodation preferences.",
+    "approach": "LLM -> Plannning Agent",
+    "result": "Detailed travel plans.",
+    "tags": [
+      "Agentic AI",
+      "LLM",
+      "Travel Tech"
+    ],
+    "category": "Agentic AI & Side Hustle",
+    "tech": [
+      "Python",
+      "OpenAI API",
+      "Streamlit",
+      "Gradio",
+      "Agentic AI"
+    ],
+    "date": "2025-01",
+    "status": "Completed",
+    "image": "assets/images/LLM AI Travel Planner.png",
+    "links": {
+      "github": "https://github.com/amr552/LLM_AI_powered_Travel_planner"
+    },
+    "featured": true,
+    "hubCategory": "Generative AI & NLP",
+    "demoPlatform": "",
+    "demoNote": "The source project is available. A public API-backed demo has not been confirmed; deployment requires a protected API key and a usage budget.",
+    "hubStatus": "Completed",
+    "tryIt": "Review the documented input form and itinerary-generation workflow."
+  },
+  {
+    "id": "plant_disease_classification",
+    "title": "Plant Disease Classification",
+    "description": "Classify leaf photos as healthy, powdery mildew or rust disease using a deep learning model.",
+    "approach": "Dataset preparation, image preprocessing, model training and Gradio deployment.",
+    "result": "A three-class image classification application with a published demo link.",
+    "tags": [
+      "Computer Vision",
+      "Python",
+      "Deep Learning",
+      "Gradio",
+      "Hugging Face"
+    ],
+    "category": "ML&CV",
+    "hubCategory": "Computer Vision",
+    "tech": [
+      "Python",
+      "Deep Learning",
+      "Gradio",
+      "Hugging Face"
+    ],
+    "status": "Completed",
+    "hubStatus": "Completed",
+    "image": "",
+    "links": {
+      "github": "https://github.com/amr552/Plant_disease_classification",
+      "demo": "https://huggingface.co/spaces/amr552/Plant_disease_clasification"
+    },
+    "featured": true,
+    "demoPlatform": "Hugging Face",
+    "demoNote": "App URL documented in the repository. The Space may need to wake up or may be unavailable.",
+    "tryIt": "Upload a plant leaf photograph to classify the visible symptoms. Use the result as a demonstration, not an agricultural diagnosis."
+  },
+  {
+    "id": "stack_overflow_salary",
+    "title": "Stack Overflow Data Science",
+    "description": "A Stack Overflow data preprocessing and machine learning project.",
+    "approach": "Python preprocessing and scikit-learn modeling.",
+    "result": "Source repository and published project page are available.",
+    "tags": [
+      "Data Science",
+      "Python",
+      "Data Preprocessing",
+      "Scikit-learn"
+    ],
+    "category": "DS&DA",
+    "hubCategory": "Data Science",
+    "tech": [
+      "Python",
+      "Data Preprocessing",
+      "Scikit-learn"
+    ],
+    "status": "Documented",
+    "hubStatus": "Documented",
+    "image": "",
+    "links": {
+      "github": "https://github.com/amr552/stack_over_flow_preprocessing_ML-sklearn-",
+      "demo": "https://amr552.github.io/stack_over_flow_preprocessing_ML-sklearn-/"
+    },
+    "featured": false,
+    "demoPlatform": "GitHub Pages",
+    "demoNote": "Published page documented in README; interactivity has not been confirmed.",
+    "tryIt": "Open the published project page or examine the source repository."
+  },
+  {
+    "id": "retail_demand",
+    "title": "Retail Demand & Inventory Optimization",
+    "description": "Forecast retail demand to support stock replenishment and reduce excess inventory.",
+    "approach": "Define the business problem, prepare historical sales data and develop demand forecasting.",
+    "result": "Project objectives and initial development are documented; final performance is not yet asserted.",
+    "tags": [
+      "Data Science",
+      "Python",
+      "Forecasting",
+      "Machine Learning"
+    ],
+    "category": "DS&DA",
+    "hubCategory": "Data Science",
+    "tech": [
+      "Python",
+      "Forecasting",
+      "Machine Learning"
+    ],
+    "status": "In development",
+    "hubStatus": "In development",
+    "image": "",
+    "links": {
+      "github": "https://github.com/amr552/retail-demand-inventory-optimization"
+    },
+    "featured": false,
+    "demoPlatform": "",
+    "demoNote": "Model demonstration is not yet confirmed.",
+    "tryIt": "Review the business problem and project development in the repository."
+  },
+  {
+    "id": "customer_churn",
+    "title": "Customer Churn Modeling",
+    "description": "Explore customer churn as a classification problem.",
+    "approach": "Review the data preprocessing and modeling work in the source files.",
+    "result": "Source repository is available; final results have not been independently reviewed.",
+    "tags": [
+      "Machine Learning",
+      "Python",
+      "Classification"
+    ],
+    "category": "ML&CV",
+    "hubCategory": "Machine Learning",
+    "tech": [
+      "Python",
+      "Classification",
+      "Machine Learning"
+    ],
+    "status": "Documented",
+    "hubStatus": "Documented",
+    "image": "",
+    "links": {
+      "github": "https://github.com/amr552/customer-churn"
+    },
+    "featured": false,
+    "demoPlatform": "",
+    "demoNote": "Public demo not confirmed.",
+    "tryIt": "Explore the repository for implementation and results."
+  },
+  {
+    "id": "faster_rcnn",
+    "title": "Faster R-CNN Exploration",
+    "description": "An object detection exploration using Faster R-CNN.",
+    "approach": "Review the implementation and experiments in the source repository.",
+    "result": "Repository is available; benchmark results have not been verified.",
+    "tags": [
+      "Computer Vision",
+      "Object Detection",
+      "Faster R-CNN"
+    ],
+    "category": "ML&CV",
+    "hubCategory": "Computer Vision",
+    "tech": [
+      "Object Detection",
+      "Faster R-CNN",
+      "Computer Vision"
+    ],
+    "status": "Documented",
+    "hubStatus": "Documented",
+    "image": "",
+    "links": {
+      "github": "https://github.com/amr552/Faster-R-CNN"
+    },
+    "featured": false,
+    "demoPlatform": "",
+    "demoNote": "Public interactive demo not confirmed.",
+    "tryIt": "Explore the implementation and available artifacts."
+  },
+  {
+    "id": "kestrel_bi",
+    "title": "Web BI Platform (Kestrel — working name)",
+    "description": "A web-first business intelligence platform for uploading data, modeling it and publishing reports.",
+    "approach": "Develop data upload, modeling, reporting and workspace management features.",
+    "result": "Phase 1 capabilities are documented in the source repository.",
+    "tags": [
+      "Software Engineering",
+      "Business Intelligence",
+      "Data Modeling",
+      "Web Applications"
+    ],
+    "category": "DS&DA",
+    "hubCategory": "Software Engineering",
+    "tech": [
+      "Business Intelligence",
+      "Data Modeling",
+      "Web Applications"
+    ],
+    "status": "In development",
+    "hubStatus": "In development",
+    "image": "",
+    "links": {
+      "github": "https://github.com/amr552/PowerBI-"
+    },
+    "featured": true,
+    "demoPlatform": "",
+    "demoNote": "A public hosted environment has not been confirmed.",
+    "tryIt": "Review the repository documentation for the report editor and publication workflow."
+  },
+  {
+    "id": "crystal_call",
+    "title": "Crystal Call — Peer-to-Peer Calling",
+    "description": "A browser-based peer-to-peer calling application with shareable connection IDs.",
+    "approach": "WebRTC and PeerJS signaling.",
+    "result": "A repository documenting the calling experience and static deployment.",
+    "tags": [
+      "Software Engineering",
+      "JavaScript",
+      "WebRTC",
+      "PeerJS"
+    ],
+    "category": "Software Engineering",
+    "hubCategory": "Software Engineering",
+    "tech": [
+      "JavaScript",
+      "WebRTC",
+      "PeerJS"
+    ],
+    "status": "Documented",
+    "hubStatus": "Documented",
+    "image": "",
+    "links": {
+      "github": "https://github.com/amr552/Flutter-App"
+    },
+    "featured": false,
+    "demoPlatform": "",
+    "demoNote": "Public interactive demo has not been confirmed.",
+    "tryIt": "Review the project documentation and source code."
+  },
+  {
+    "id": "children_missions",
+    "title": "Children Mission Tracker",
+    "description": "A responsive multilingual app for organizing and tracking daily missions and chores.",
+    "approach": "Browser-local data storage and drag-and-drop interaction.",
+    "result": "A front-end application documented in the repository.",
+    "tags": [
+      "Software Engineering",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "LocalStorage"
+    ],
+    "category": "Software Engineering",
+    "hubCategory": "Software Engineering",
+    "tech": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "LocalStorage"
+    ],
+    "status": "Documented",
+    "hubStatus": "Documented",
+    "image": "",
+    "links": {
+      "github": "https://github.com/amr552/children-Tracker"
+    },
+    "featured": false,
+    "demoPlatform": "",
+    "demoNote": "Public interactive demo has not been confirmed.",
+    "tryIt": "Review the project documentation and source code."
+  },
+  {
+    "id": "python_expedition",
+    "title": "Python Expedition — Learning Labs",
+    "description": "Beginner Python assignments and a final Snake Game project created for a programming class.",
+    "approach": "Structured assignments, starter code and a final practical project.",
+    "result": "A collection of exercises and project instructions.",
+    "tags": [
+      "Software Engineering",
+      "Python",
+      "Teaching",
+      "Programming"
+    ],
+    "category": "Software Engineering",
+    "hubCategory": "Software Engineering",
+    "tech": [
+      "Python",
+      "Teaching",
+      "Programming"
+    ],
+    "status": "Documented",
+    "hubStatus": "Documented",
+    "image": "",
+    "links": {
+      "github": "https://github.com/amr552/share-network-python-expedition"
+    },
+    "featured": false,
+    "demoPlatform": "",
+    "demoNote": "Public interactive demo has not been confirmed.",
+    "tryIt": "Review the project documentation and source code."
+  },
+  {
+    "id": "java_ecommerce",
+    "title": "Java E-Commerce Application",
+    "description": "A Java application for basic e-commerce workflows, with customer and owner access.",
+    "approach": "Java application development with Maven.",
+    "result": "Runnable local project with setup instructions.",
+    "tags": [
+      "Software Engineering",
+      "Java",
+      "Maven"
+    ],
+    "category": "Software Engineering",
+    "hubCategory": "Software Engineering",
+    "tech": [
+      "Java",
+      "Maven"
+    ],
+    "status": "Documented",
+    "hubStatus": "Documented",
+    "image": "",
+    "links": {
+      "github": "https://github.com/amr552/e-commerce-Java-project-"
+    },
+    "featured": false,
+    "demoPlatform": "",
+    "demoNote": "Public interactive demo has not been confirmed.",
+    "tryIt": "Review the project documentation and source code."
+  },
+  {
+    "id": "ai_documentary_studio",
+    "title": "AI Historical Documentary Studio",
+    "description": "An experimental application for assisting the creation of historical documentary content.",
+    "approach": "AI Studio prototype with a Gemini API integration.",
+    "result": "Local setup is documented; public API-backed access has not been confirmed.",
+    "tags": [
+      "Generative AI & NLP",
+      "JavaScript",
+      "Gemini API",
+      "Generative AI"
+    ],
+    "category": "Generative AI & NLP",
+    "hubCategory": "Generative AI & NLP",
+    "tech": [
+      "JavaScript",
+      "Gemini API",
+      "Generative AI"
+    ],
+    "status": "Documented",
+    "hubStatus": "Documented",
+    "image": "",
+    "links": {
+      "github": "https://github.com/amr552/AI-Islamic-Historical-Documentary-studio"
+    },
+    "featured": false,
+    "demoPlatform": "",
+    "demoNote": "Public interactive demo has not been confirmed.",
+    "tryIt": "Review the project documentation and source code."
+  }
 ]

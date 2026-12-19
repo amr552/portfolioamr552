@@ -10,6 +10,11 @@ const App = {
     init: async () => {
         App.setupTheme();
         await App.loadData();
+        if (!App.data.profile || !App.data.projects) {
+            const grid = document.getElementById('projects-grid');
+            if (grid) grid.textContent = 'Projects could not be loaded. Please refresh the page.';
+            return;
+        }
 
         App.renderHeaderComponents();
         App.renderFooter();
@@ -21,10 +26,7 @@ const App = {
             App.renderHero();
             App.renderSkills();
             App.renderTimeline();
-            App.renderProjects();
-
-            // Render Project Categories on Index
-            App.renderProjectCategories();
+            ProjectHub.init(App.data.projects || []);
         }
 
         App.setupInteractions();
@@ -90,7 +92,8 @@ const App = {
         const p = App.data.profile.basics;
         setText('hero-name', p.name);
         setText('hero-role', p.role);
-        setText('hero-summary', p.label);
+        setText('hero-summary', p.summary || p.label);
+        document.title = `Basira Project Hub | ${p.name}`;
 
         // Render Profile Photo
         const photoContainer = document.querySelector('.hero-photo');
@@ -133,81 +136,8 @@ const App = {
     },
 
     // --- Projects Rendering & Categories ---
-    renderProjectCategories: () => {
-        const controls = document.querySelector('#projects .controls');
-        if (!controls || document.getElementById('project-filters')) return; // Avoid duplicating
-
-        const categoryDiv = document.createElement('div');
-        categoryDiv.id = 'project-filters';
-        categoryDiv.className = 'category-filters';
-        categoryDiv.style.position = 'static'; // Not sticky here
-        categoryDiv.style.margin = '20px 0';
-        categoryDiv.style.background = 'transparent';
-
-        categoryDiv.innerHTML = `
-            <button class="cat-btn active" onclick="App.filterProjects('all', this)">All Projects</button>
-            <button class="cat-btn" onclick="App.filterProjects('DS&DA', this)">DS & DA</button>
-            <button class="cat-btn" onclick="App.filterProjects('ML&CV', this)">ML & CV</button>
-            <button class="cat-btn" onclick="App.filterProjects('Agentic AI & Side Hustle', this)">Agentic AI & Side Hustle</button>
-        `;
-
-        controls.insertBefore(categoryDiv, controls.lastElementChild); // Insert before grid
-    },
-
-    filterProjects: (cat, btn) => {
-        App.state.activeProjectFilter = cat;
-        // Update Buttons
-        document.querySelectorAll('#project-filters .cat-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        App.renderProjects();
-    },
-
     renderProjects: () => {
-        const container = document.getElementById('projects-grid');
-        if (!container) return;
-
-        const skillFilter = App.state.activeSkill;
-        const catFilter = App.state.activeProjectFilter;
-        const search = document.getElementById('project-search')?.value.toLowerCase() || '';
-
-        const projects = App.data.projects.filter(p => {
-            const matchesSkill = !skillFilter || p.tech.includes(skillFilter) || p.tags.includes(skillFilter);
-            const matchesSearch = !search || p.title.toLowerCase().includes(search) || p.description.toLowerCase().includes(search);
-            const matchesCat = catFilter === 'all' || p.category === catFilter;
-
-            return matchesSkill && matchesSearch && matchesCat;
-        });
-
-        if (projects.length === 0) {
-            container.innerHTML = `<p>No projects found matching your criteria.</p>`;
-            return;
-        }
-
-        container.innerHTML = projects.map(p => {
-            const imageHtml = p.image
-                ? `<div class="project-image"><img src="${p.image}" alt="${p.title}" onerror="this.onerror=null;this.parentElement.style.background='#eee'"></div>`
-                : '<div class="project-image" style="background:#ddd;"></div>';
-
-            const techHtml = p.tech.map(t => `<span class="tag-chip">${t}</span>`).join('');
-            const linksHtml = Object.entries(p.links).map(([key, url]) =>
-                `<a href="${url}" target="_blank">${key.charAt(0).toUpperCase() + key.slice(1)} ↗</a>`
-            ).join('');
-
-            return `
-            <div class="project-card" id="${p.id}">
-                ${imageHtml}
-                <div class="project-content">
-                    <div class="project-header">
-                        <div class="project-title">${p.title}</div>
-                        <div class="project-status">${p.status}</div>
-                    </div>
-                    <div class="project-desc">${p.description}</div>
-                    <div class="project-tags">${techHtml}</div>
-                    <div class="project-links">${linksHtml}</div>
-                </div>
-            </div>
-            `;
-        }).join('');
+        if (window.ProjectHub) ProjectHub.setSkill(App.state.activeSkill);
     },
 
     // --- Certificates Page Logic ---
@@ -274,6 +204,7 @@ const App = {
         });
         App.renderProjects();
         App.highlightTimeline(App.state.activeSkill);
+        document.getElementById('projects')?.scrollIntoView({behavior:'smooth'});
     },
 
     highlightTimeline: (skill) => {
@@ -287,6 +218,7 @@ const App = {
     },
 
     scrollToProject: (pid) => {
+        if (!document.getElementById(pid)) ProjectHub.reset();
         const el = document.getElementById(pid);
         if (el) {
             el.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -298,9 +230,6 @@ const App = {
     setupInteractions: () => {
         const toggle = document.getElementById('theme-toggle');
         if (toggle) toggle.addEventListener('click', App.toggleTheme);
-
-        const searchInput = document.getElementById('project-search');
-        if (searchInput) searchInput.addEventListener('input', App.renderProjects);
 
         // Modal logic (if present on index)
         const modal = document.getElementById('qr-modal');
@@ -331,4 +260,6 @@ function getIcon(name) {
     return icons[name.toLowerCase()] || icons['default'];
 }
 
+window.App = App;
 document.addEventListener('DOMContentLoaded', App.init);
+

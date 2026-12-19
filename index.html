@@ -5,13 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Portfolio of a Data Scientist & ML Engineer. Specializing in Data Analysis, Machine Learning, Computer Vision, and Agentic AI.">
+        content="Explore Basira’s data analytics, data science, machine learning, computer vision, generative AI and software projects by Amr Ahmed.">
     <meta name="keywords"
         content="Python, SQL, Excel, Power BI, Numpy, Pandas, Matplotlib, Seaborn, Scikit-learn, TensorFlow, PyTorch, Keras, Streamlit, CNN, Fine Tuning, Data Analyst, Data Science, Computer Vision, Machine Learning, Agentic AI, n8n, AI Engineer, Portfolio">
-    <title>Portfolio Loading...</title>
+    <title>Basira Project Hub | Amr Ahmed</title>
 
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/hub.css">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,7 +40,7 @@
             <nav class="nav-links">
                 <a href="#hero">Bio</a>
                 <a href="#timeline">Journey</a>
-                <a href="#projects">Projects</a>
+                <a href="#projects">Project Hub</a>
                 <a href="#skills">Skills</a>
             </nav>
 
@@ -84,9 +85,10 @@
         <section id="hero">
             <div class="container hero-content">
                 <div class="hero-text">
-                    <h1 id="hero-name">Name</h1>
-                    <h2 id="hero-role">Role</h2>
-                    <p id="hero-summary">Summary</p>
+                    <h1 id="hero-name">Amr Ahmed</h1>
+                    <h2 id="hero-role">Data Science &amp; AI</h2>
+                    <p id="hero-summary">Explore practical data and AI projects.</p>
+                    <a class="hub-hero-link" href="#projects">Explore the Project Hub</a>
                     <div class="hero-tags" id="hero-tags">
                         <!-- Brief highlights -->
                     </div>
@@ -96,6 +98,39 @@
 
                     <div class="photo-placeholder"></div>
                 </div>
+            </div>
+        </section>
+
+        <!-- Basira Project Hub -->
+        <section id="projects" aria-labelledby="hub-title">
+            <div class="container hub-container">
+                <div class="hub-intro">
+                    <div>
+                        <h2 id="hub-title">Basira Project Hub</h2>
+                        <p>Explore real projects in data, AI and software. Try published demos, review the approach and explore the source code.</p>
+                    </div>
+                    <div class="hub-counts" aria-label="Project counts">
+                        <div><strong id="hub-total">—</strong><span>Projects</span></div>
+                        <div><strong id="hub-demos">—</strong><span>Published links</span></div>
+                        <div><strong id="hub-streamlit">—</strong><span>Streamlit apps</span></div>
+                    </div>
+                </div>
+                <div class="hub-warm" id="hub-warm" hidden>
+                    <div><strong>Live demo preloading</strong><p id="hub-warm-status" role="status">Preparing demo connections on entry. Sleeping apps may still need a manual wake-up.</p></div>
+                    <button class="hub-secondary" id="hub-warm-toggle" type="button">Pause preloading</button>
+                </div>
+                <div class="hub-controls">
+                    <div class="hub-control-row">
+                        <label class="hub-search"><span>Search projects</span><input type="search" id="project-search" placeholder="Name, skill, tool or topic…" autocomplete="off"></label>
+                        <label class="hub-select"><span>Availability</span><select id="hub-availability"><option value="all">All projects</option><option value="demo">Published demo / page</option><option value="source">Source only</option><option value="development">In development</option></select></label>
+                        <label class="hub-select"><span>Sort by</span><select id="hub-sort"><option value="featured">Featured first</option><option value="title">Name A–Z</option><option value="category">Category</option></select></label>
+                    </div>
+                    <div id="project-filters" class="hub-categories" aria-label="Filter by project category"></div>
+                    <div class="hub-results"><p id="hub-result-count" role="status"></p><button class="hub-clear" id="hub-reset" type="button">Clear filters</button></div>
+                    <div class="filter-message" id="filter-message"></div>
+                </div>
+                <div class="projects-list hub-grid" id="projects-grid"><p>Loading projects…</p></div>
+                <noscript>Enable JavaScript to explore projects and open demos.</noscript>
             </div>
         </section>
 
@@ -123,26 +158,6 @@
                 <!-- Vertical Timeline -->
                 <div class="timeline-vertical" id="timeline-list">
                     <!-- Timeline items injected -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects (Detailed Cards) -->
-        <section id="projects">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Projects</h2>
-                </div>
-
-                <div class="controls">
-                    <div class="search-bar">
-                        <input type="text" id="project-search" placeholder="Search projects...">
-                    </div>
-                    <div class="filter-message" id="filter-message"></div>
-                </div>
-
-                <div class="projects-list" id="projects-grid">
-                    <!-- Project Cards injected -->
                 </div>
             </div>
         </section>
@@ -181,6 +196,12 @@
         </div>
     </div>
 
+    <dialog id="hub-dialog" class="hub-dialog" aria-labelledby="hub-dialog-title">
+        <div class="hub-dialog-head"><div><p id="hub-dialog-category" class="hub-eyebrow"></p><h2 id="hub-dialog-title">Project details</h2></div><button id="hub-dialog-close" class="hub-secondary" type="button" aria-label="Close project">Close</button></div>
+        <div id="hub-dialog-content" class="hub-dialog-content"></div>
+        <div id="hub-demo-stage" class="hub-demo-stage" hidden></div>
+    </dialog>
+    <script src="assets/js/hub.js"></script>
     <script src="assets/js/main.js"></script>
 </body>
 

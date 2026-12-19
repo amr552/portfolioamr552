@@ -199,11 +199,10 @@
     },
     "featured": false,
     "hubCategory": "Machine Learning",
-    "demoPlatform": "In-browser guided demo",
-    "demoNote": "Uses the original project assets, with fixed, supported inputs. No upload or Streamlit wake-up is required.",
+    "demoPlatform": "",
+    "demoNote": "Interactive prediction temporarily disabled. During exact reproduction of the published model, some outputs were negative and the original inverse transformation could not be verified as a valid price. The model target scaling and currency need verification.",
     "hubStatus": "Completed",
-    "tryIt": "Open the guided interactive test to explore the original project data or model using supported inputs.",
-    "nativeDemo": "pizza"
+    "tryIt": "Review the source code. Prediction is disabled to prevent invalid price estimates."
   },
   {
     "id": "excel_market_analysis",

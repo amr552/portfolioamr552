@@ -30,7 +30,12 @@
     "demoPlatform": "",
     "demoNote": "Original Power BI Desktop report is documented; a public interactive report has not been confirmed.",
     "hubStatus": "Completed",
-    "tryIt": "Review the report screenshot and the source analysis. A public Power BI embed or a web reconstruction is a next step."
+    "tryIt": "Review the report screenshot and the source analysis. A public Power BI embed or a web reconstruction is a next step.",
+    "cover": "assets/images/covers/analyzsisproject1.webp",
+    "coverAlt": "Illustrative cover for Car Crash Analysis Dashboard",
+    "projectPath": "projects/car-crash-analysis/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
   },
   {
     "id": "sales_analysis_python_project2",
@@ -58,7 +63,8 @@
     "image": "assets/images/Sales pipeline.png",
     "links": {
       "github": "https://github.com/amr552/CRM-Sales-Opportunities",
-      "demo": "https://exdkc9bhlltxnwp2nqengp.streamlit.app/"
+      "demo": "https://exdkc9bhlltxnwp2nqengp.streamlit.app/",
+      "website": "https://exdkc9bhlltxnwp2nqengp.streamlit.app/"
     },
     "featured": true,
     "hubCategory": "Data Analytics",
@@ -67,7 +73,15 @@
     "hubStatus": "Completed",
     "hubHidden": true,
     "nativeDemo": "crm",
-    "tryIt": "Open the guided interactive test to explore the original project data or model using supported inputs."
+    "tryIt": "Open the guided interactive test to explore the original project data or model using supported inputs.",
+    "cover": "assets/images/covers/sales_analysis_python_project2.webp",
+    "coverAlt": "Illustrative cover for CRM Sales Opportunities Dashboard",
+    "projectPath": "projects/crm-sales-opportunities/",
+    "websitePlatform": "Streamlit",
+    "websiteStatus": "Hosted address · loading",
+    "websiteNote": "This URL is documented by the project repository. The website reached its loading screen during the check; the original server may take time to start.",
+    "websiteSource": "https://github.com/amr552/CRM-Sales-Opportunities/blob/main/README.md",
+    "websiteChecked": "2026-12-19"
   },
   {
     "id": "UK_Railway_streamlit_project3",
@@ -94,7 +108,8 @@
     "image": "assets/images/UK_Train_performance.png",
     "links": {
       "github": "https://github.com/amr552/UK-Rail-",
-      "demo": "https://pdxgl7tx9y5gbqyrdncawc.streamlit.app/"
+      "demo": "https://pdxgl7tx9y5gbqyrdncawc.streamlit.app/",
+      "website": "https://pdxgl7tx9y5gbqyrdncawc.streamlit.app/"
     },
     "featured": true,
     "hubCategory": "Data Analytics",
@@ -102,7 +117,15 @@
     "demoNote": "Uses the original project assets, with fixed, supported inputs. No upload or Streamlit wake-up is required.",
     "hubStatus": "Completed",
     "tryIt": "Open the guided interactive test to explore the original project data or model using supported inputs.",
-    "nativeDemo": "rail"
+    "nativeDemo": "rail",
+    "cover": "assets/images/covers/uk_railway_streamlit_project3.webp",
+    "coverAlt": "Illustrative cover for UK National Rail Performance",
+    "projectPath": "projects/uk-rail-performance/",
+    "websitePlatform": "Streamlit",
+    "websiteStatus": "Hosted address · loading",
+    "websiteNote": "This URL is documented by the project repository. The website reached its loading screen during the check; the original server may take time to start.",
+    "websiteSource": "https://github.com/amr552/UK-Rail-/blob/main/README.md",
+    "websiteChecked": "2026-12-19"
   },
   {
     "id": "tips_prediction_project4",
@@ -128,7 +151,8 @@
     "image": "assets/images/tips_prediction.png",
     "links": {
       "github": "https://github.com/amr552/tips-prediction-Machine-learning-",
-      "demo": "https://hwnmvk2yfjex8vmuesooij.streamlit.app/"
+      "demo": "https://hwnmvk2yfjex8vmuesooij.streamlit.app/",
+      "website": "https://hwnmvk2yfjex8vmuesooij.streamlit.app/"
     },
     "featured": true,
     "hubCategory": "Machine Learning",
@@ -136,7 +160,15 @@
     "demoNote": "Uses the original project assets, with fixed, supported inputs. No upload or Streamlit wake-up is required.",
     "hubStatus": "Completed",
     "tryIt": "Open the guided interactive test to explore the original project data or model using supported inputs.",
-    "nativeDemo": "tips"
+    "nativeDemo": "tips",
+    "cover": "assets/images/covers/tips_prediction_project4.webp",
+    "coverAlt": "Illustrative cover for Tips Prediction ML",
+    "projectPath": "projects/tips-prediction/",
+    "websitePlatform": "Streamlit",
+    "websiteStatus": "Hosted address · loading",
+    "websiteNote": "This URL is documented by the project repository. The website reached its loading screen during the check; the original server may take time to start.",
+    "websiteSource": "https://github.com/amr552/tips-prediction-Machine-learning-/blob/main/README.md",
+    "websiteChecked": "2026-12-19"
   },
   {
     "id": "car_price_ml",
@@ -162,7 +194,8 @@
     "image": "assets/images/car-price-prediction.png",
     "links": {
       "github": "https://github.com/amr552/car_price_prediction_ML_model",
-      "demo": "https://carpricepredictionmlmodel-gqpfs42t2efevhkspnavfu.streamlit.app/"
+      "demo": "https://carpricepredictionmlmodel-gqpfs42t2efevhkspnavfu.streamlit.app/",
+      "website": "https://carpricepredictionmlmodel-gqpfs42t2efevhkspnavfu.streamlit.app/"
     },
     "featured": true,
     "hubCategory": "Machine Learning",
@@ -170,7 +203,15 @@
     "demoNote": "Uses the original project assets, with fixed, supported inputs. No upload or Streamlit wake-up is required.",
     "hubStatus": "Completed",
     "tryIt": "Open the guided interactive test to explore the original project data or model using supported inputs.",
-    "nativeDemo": "car"
+    "nativeDemo": "car",
+    "cover": "assets/images/covers/car_price_ml.webp",
+    "coverAlt": "Illustrative cover for Car Price Prediction",
+    "projectPath": "projects/car-price-prediction/",
+    "websitePlatform": "Streamlit",
+    "websiteStatus": "Hosted address · loading",
+    "websiteNote": "This URL is documented by the project repository. The website reached its loading screen during the check; the original server may take time to start.",
+    "websiteSource": "https://github.com/amr552/car_price_prediction_ML_model/blob/main/README.md",
+    "websiteChecked": "2026-12-19"
   },
   {
     "id": "pizza_price_ml",
@@ -195,14 +236,23 @@
     "image": "assets/images/Pizza Price Prediction.png",
     "links": {
       "github": "https://github.com/amr552/pizzapricepredictionregapp",
-      "demo": "https://pizzaprice.streamlit.app/"
+      "demo": "https://pizzaprice.streamlit.app/",
+      "website": "https://pizzaprice.streamlit.app/"
     },
     "featured": false,
     "hubCategory": "Machine Learning",
     "demoPlatform": "",
     "demoNote": "Interactive prediction temporarily disabled. During exact reproduction of the published model, some outputs were negative and the original inverse transformation could not be verified as a valid price. The model target scaling and currency need verification.",
     "hubStatus": "Completed",
-    "tryIt": "Review the source code. Prediction is disabled to prevent invalid price estimates."
+    "tryIt": "Review the source code. Prediction is disabled to prevent invalid price estimates.",
+    "cover": "assets/images/covers/pizza_price_ml.webp",
+    "coverAlt": "Illustrative cover for Pizza Price Prediction",
+    "projectPath": "projects/pizza-price-prediction/",
+    "websitePlatform": "Streamlit",
+    "websiteStatus": "Original app · model issue",
+    "websiteNote": "This URL is documented by the project repository. The website reached its loading screen during the check; the original server may take time to start. The original price model returned invalid negative estimates in earlier tests; guided predictions remain disabled.",
+    "websiteSource": "https://github.com/amr552/pizzapricepredictionregapp/blob/main/README.md",
+    "websiteChecked": "2026-12-19"
   },
   {
     "id": "excel_market_analysis",
@@ -231,7 +281,12 @@
     "demoPlatform": "",
     "demoNote": "",
     "hubStatus": "Completed",
-    "tryIt": "View the original workbook analysis, privacy masking approach and available screenshots."
+    "tryIt": "View the original workbook analysis, privacy masking approach and available screenshots.",
+    "cover": "assets/images/covers/excel_market_analysis.webp",
+    "coverAlt": "Illustrative cover for Market Customer Analysis (Excel)",
+    "projectPath": "projects/market-customer-analysis/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
   },
   {
     "id": "llm_interview_trainer",
@@ -263,7 +318,12 @@
     "demoPlatform": "",
     "demoNote": "The source project is available. A public API-backed demo has not been confirmed; deployment requires a protected API key and a usage budget.",
     "hubStatus": "Completed",
-    "tryIt": "Review the documented workflow: choose a role, difficulty and topic; generate practice questions; reveal answers after attempting them."
+    "tryIt": "Review the documented workflow: choose a role, difficulty and topic; generate practice questions; reveal answers after attempting them.",
+    "cover": "assets/images/covers/llm_interview_trainer.webp",
+    "coverAlt": "Illustrative cover for AI Interview Trainer",
+    "projectPath": "projects/ai-interview-trainer/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
   },
   {
     "id": "llm_recipe_gen",
@@ -296,7 +356,12 @@
     "demoPlatform": "",
     "demoNote": "The source project is available. A public API-backed demo has not been confirmed; deployment requires a protected API key and a usage budget.",
     "hubStatus": "Completed",
-    "tryIt": "Review the documented ingredient-based recipe workflow, including cuisine, servings and dietary preferences."
+    "tryIt": "Review the documented ingredient-based recipe workflow, including cuisine, servings and dietary preferences.",
+    "cover": "assets/images/covers/llm_recipe_gen.webp",
+    "coverAlt": "Illustrative cover for AI Recipe Generator",
+    "projectPath": "projects/ai-recipe-generator/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
   },
   {
     "id": "llm_slide_gen",
@@ -326,7 +391,12 @@
     "demoPlatform": "",
     "demoNote": "The source project is available. A public API-backed demo has not been confirmed; deployment requires a protected API key and a usage budget.",
     "hubStatus": "Completed",
-    "tryIt": "Review the guided prompt workflow and optional AI-generated slide-outline mode."
+    "tryIt": "Review the guided prompt workflow and optional AI-generated slide-outline mode.",
+    "cover": "assets/images/covers/llm_slide_gen.webp",
+    "coverAlt": "Illustrative cover for Slide Prompt Builder",
+    "projectPath": "projects/slide-prompt-builder/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
   },
   {
     "id": "llm_travel_planner",
@@ -358,7 +428,12 @@
     "demoPlatform": "",
     "demoNote": "The source project is available. A public API-backed demo has not been confirmed; deployment requires a protected API key and a usage budget.",
     "hubStatus": "Completed",
-    "tryIt": "Review the documented input form and itinerary-generation workflow."
+    "tryIt": "Review the documented input form and itinerary-generation workflow.",
+    "cover": "assets/images/covers/llm_travel_planner.webp",
+    "coverAlt": "Illustrative cover for AI Travel Planner",
+    "projectPath": "projects/ai-travel-planner/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
   },
   {
     "id": "plant_disease_classification",
@@ -386,12 +461,21 @@
     "image": "",
     "links": {
       "github": "https://github.com/amr552/Plant_disease_classification",
-      "demo": "https://huggingface.co/spaces/amr552/Plant_disease_clasification"
+      "demo": "https://huggingface.co/spaces/amr552/Plant_disease_clasification",
+      "website": "https://huggingface.co/spaces/amr552/Plant_disease_clasification"
     },
     "featured": true,
     "demoPlatform": "Hugging Face",
     "demoNote": "Potato-only guided testing is pending. The published classifier has Healthy, Powdery and Rust classes; potato-specific training and test samples have not been verified. Uploads are disabled here to avoid misleading predictions.",
-    "tryIt": "Review the approach and source. A verified potato-compatible model and labeled potato leaf examples are required before enabling predictions."
+    "tryIt": "Review the approach and source. A verified potato-compatible model and labeled potato leaf examples are required before enabling predictions.",
+    "cover": "assets/images/covers/plant_disease_classification.webp",
+    "coverAlt": "Illustrative cover for Plant Disease Classification",
+    "projectPath": "projects/plant-disease-classification/",
+    "websitePlatform": "Hugging Face Spaces",
+    "websiteStatus": "Space running · potato model unverified",
+    "websiteNote": "The Space was marked Running. The existing model has not been verified for potato-only inputs; use the external app only as the original general plant-classification project.",
+    "websiteSource": "https://github.com/amr552/Plant_disease_classification/blob/main/README.md",
+    "websiteChecked": "2026-12-19"
   },
   {
     "id": "stack_overflow_salary",
@@ -417,12 +501,21 @@
     "image": "",
     "links": {
       "github": "https://github.com/amr552/stack_over_flow_preprocessing_ML-sklearn-",
-      "demo": "https://amr552.github.io/stack_over_flow_preprocessing_ML-sklearn-/"
+      "demo": "https://amr552.github.io/stack_over_flow_preprocessing_ML-sklearn-/",
+      "website": "https://amr552.github.io/stack_over_flow_preprocessing_ML-sklearn-/"
     },
     "featured": false,
     "demoPlatform": "GitHub Pages",
     "demoNote": "Published page documented in README; interactivity has not been confirmed.",
-    "tryIt": "Open the published project page or examine the source repository."
+    "tryIt": "Open the published project page or examine the source repository.",
+    "cover": "assets/images/covers/stack_overflow_salary.webp",
+    "coverAlt": "Illustrative cover for Stack Overflow Data Science",
+    "projectPath": "projects/stack-overflow-data-science/",
+    "websitePlatform": "GitHub Pages",
+    "websiteStatus": "Page reachable · API disconnected",
+    "websiteNote": "The original page loaded, but its prediction API reported a disconnected Flask server. It is not a verified working predictor.",
+    "websiteSource": "https://github.com/amr552/stack_over_flow_preprocessing_ML-sklearn-/blob/main/README.md",
+    "websiteChecked": "2026-12-19"
   },
   {
     "id": "retail_demand",
@@ -452,7 +545,12 @@
     "featured": false,
     "demoPlatform": "",
     "demoNote": "Model demonstration is not yet confirmed.",
-    "tryIt": "Review the business problem and project development in the repository."
+    "tryIt": "Review the business problem and project development in the repository.",
+    "cover": "assets/images/covers/retail_demand.webp",
+    "coverAlt": "Illustrative cover for Retail Demand & Inventory Optimization",
+    "projectPath": "projects/retail-demand-forecasting/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
   },
   {
     "id": "customer_churn",
@@ -481,7 +579,12 @@
     "featured": false,
     "demoPlatform": "",
     "demoNote": "Public demo not confirmed.",
-    "tryIt": "Explore the repository for implementation and results."
+    "tryIt": "Explore the repository for implementation and results.",
+    "cover": "assets/images/covers/customer_churn.webp",
+    "coverAlt": "Illustrative cover for Customer Churn Modeling",
+    "projectPath": "projects/customer-churn/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
   },
   {
     "id": "faster_rcnn",
@@ -510,7 +613,12 @@
     "featured": false,
     "demoPlatform": "",
     "demoNote": "Public interactive demo not confirmed.",
-    "tryIt": "Explore the implementation and available artifacts."
+    "tryIt": "Explore the implementation and available artifacts.",
+    "cover": "assets/images/covers/faster_rcnn.webp",
+    "coverAlt": "Illustrative cover for Faster R-CNN Exploration",
+    "projectPath": "projects/faster-rcnn/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
   },
   {
     "id": "kestrel_bi",
@@ -540,7 +648,12 @@
     "featured": true,
     "demoPlatform": "",
     "demoNote": "A public hosted environment has not been confirmed.",
-    "tryIt": "Review the repository documentation for the report editor and publication workflow."
+    "tryIt": "Review the repository documentation for the report editor and publication workflow.",
+    "cover": "assets/images/covers/kestrel_bi.webp",
+    "coverAlt": "Illustrative cover for Web BI Platform (Kestrel — working name)",
+    "projectPath": "projects/kestrel-bi/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
   },
   {
     "id": "crystal_call",
@@ -570,7 +683,12 @@
     "featured": false,
     "demoPlatform": "",
     "demoNote": "Public interactive demo has not been confirmed.",
-    "tryIt": "Review the project documentation and source code."
+    "tryIt": "Review the project documentation and source code.",
+    "cover": "assets/images/covers/crystal_call.webp",
+    "coverAlt": "Illustrative cover for Crystal Call — Peer-to-Peer Calling",
+    "projectPath": "projects/crystal-call/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "The README provides GitHub Pages deployment instructions but does not confirm a deployed URL. Source code is available."
   },
   {
     "id": "children_missions",
@@ -602,7 +720,12 @@
     "featured": false,
     "demoPlatform": "",
     "demoNote": "Public interactive demo has not been confirmed.",
-    "tryIt": "Review the project documentation and source code."
+    "tryIt": "Review the project documentation and source code.",
+    "cover": "assets/images/covers/children_missions.webp",
+    "coverAlt": "Illustrative cover for Children Mission Tracker",
+    "projectPath": "projects/children-mission-tracker/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
   },
   {
     "id": "python_expedition",
@@ -632,7 +755,12 @@
     "featured": false,
     "demoPlatform": "",
     "demoNote": "Public interactive demo has not been confirmed.",
-    "tryIt": "Review the project documentation and source code."
+    "tryIt": "Review the project documentation and source code.",
+    "cover": "assets/images/covers/python_expedition.webp",
+    "coverAlt": "Illustrative cover for Python Expedition — Learning Labs",
+    "projectPath": "projects/python-expedition/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
   },
   {
     "id": "java_ecommerce",
@@ -660,7 +788,12 @@
     "featured": false,
     "demoPlatform": "",
     "demoNote": "Public interactive demo has not been confirmed.",
-    "tryIt": "Review the project documentation and source code."
+    "tryIt": "Review the project documentation and source code.",
+    "cover": "assets/images/covers/java_ecommerce.webp",
+    "coverAlt": "Illustrative cover for Java E-Commerce Application",
+    "projectPath": "projects/java-ecommerce/",
+    "websiteStatus": "No published URL found",
+    "websiteNote": "No public application URL was found in the repository README or About section. The source code and case study are available."
   },
   {
     "id": "ai_documentary_studio",
@@ -685,11 +818,20 @@
     "hubStatus": "Documented",
     "image": "",
     "links": {
-      "github": "https://github.com/amr552/AI-Islamic-Historical-Documentary-studio"
+      "github": "https://github.com/amr552/AI-Islamic-Historical-Documentary-studio",
+      "website": "https://ai.studio/apps/4312aaae-5c88-4692-8941-7fe9befa322d"
     },
     "featured": false,
     "demoPlatform": "",
     "demoNote": "Public interactive demo has not been confirmed.",
-    "tryIt": "Review the project documentation and source code."
+    "tryIt": "Review the project documentation and source code.",
+    "cover": "assets/images/covers/ai_documentary_studio.webp",
+    "coverAlt": "Illustrative cover for AI Historical Documentary Studio",
+    "projectPath": "projects/ai-documentary-studio/",
+    "websitePlatform": "Google AI Studio",
+    "websiteStatus": "Documented · access not verified",
+    "websiteNote": "This is the app URL documented by the repository. Access could not be verified because the Google sign-in step was unavailable.",
+    "websiteSource": "https://github.com/amr552/AI-Islamic-Historical-Documentary-studio/blob/main/README.md",
+    "websiteChecked": "2026-12-19"
   }
 ]
